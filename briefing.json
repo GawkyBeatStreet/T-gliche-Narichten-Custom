@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-13T19:30:03.952Z",
-  "lastUpdated": "13.12.2026, 20:30 Uhr",
-  "attemptDate": "2026-12-13",
-  "completedDate": "2026-12-13",
+  "generatedAt": "2026-12-14T21:35:26.463Z",
+  "lastUpdated": "14.12.2026, 22:35 Uhr",
+  "attemptDate": "2026-12-14",
+  "completedDate": "2026-12-14",
   "sectionsDone": {
     "world": true,
     "cards": true,
     "overview": true
   },
-  "isWeekendEdition": true,
-  "morningSynthesis": "Die Märkte stehen am Scheideweg zwischen populistischer Fiskalpolitik, geldpolitischer Härte und strukturellen Effizienzzäsuren im Technologiesektor. Während der G20-Gipfel in Florida das Ende des traditionellen Globalismus einläutet, erzwingen geopolitische Spannungen und technologische Umwälzungen eine Neubewertung globaler Lieferketten und Risikoprämien.",
+  "isWeekendEdition": false,
+  "morningSynthesis": "Die globalen Kapitalmärkte stehen im Zeichen einer scharfen Neubewertung von Technologie- und KI-Infrastrukturen, ausgelöst durch Effizienzsprünge chinesischer Start-ups wie DeepSeek. Parallel dazu überschattet der in Miami tagende G20-Gipfel unter US-Präsident Donald Trump die diplomatischen Bemühungen, während geopolitische Konflikte und protektionistische Handelsströme die makroökonomische Stabilität belasten.",
   "intermarket": {
-    "title": "Kapitalflüsse im Schatten geldpolitischer Divergenz und Fiskalwende",
-    "summary": "Die Anleihemärkte navigieren durch eine Gemengelage aus hartnäckiger Inflation, politischen Einmischungsversuchen in Notenbankstrukturen und einer zunehmenden Fragmentierung der internationalen Handelsbeziehungen.",
-    "contextExplanation": "Die Renditen von US-Staatsanleihen und europäischen Bonds spiegeln die wachsende Skepsis der Investoren gegenüber ausufernden Staatsausgaben und protektionistischen Maßnahmen wider. Trotz anhaltender politischer Druckversuche auf die Federal Reserve, die Zinsen entgegen den Inflationsdaten zu senken, hält die Notenbank an ihrem restriktiven Kurs fest. Dies führt zu einer anhaltenden Verunsicherung an den Rentenmärkten, während institutionelle Anleger verstärkt in sichere Häfen wie den Schweizer Franken und den japanischen Yen umschichten.",
-    "bearCase": "Sollte sich der politische Druck auf die Unabhängigkeit der Zentralbanken massiv verschärfen und zu unkoordinierten Zinsschritten führen, droht ein empfindlicher Vertrauensverlust in westliche Staatspapiere und eine beschleunigte Kapitalflucht in alternative Sachwerte.",
+    "title": "Anleihemärkte im Schatten des Tech-Abverkaufs und fiskalischer Spannungen",
+    "summary": "Staatsanleihen verzeichnen Zuflüsse in sichere Häfen, während die Renditen aufgrund hartnäckiger Inflationsdaten und anhaltenden politischen Drucks auf die Notenbank volatil bleiben.",
+    "contextExplanation": "Die jüngsten Inflationszahlen und der breit angelegte Abverkauf an den Aktienmärkten haben Investoren dazu veranlasst, Risiko-Assets zu reduzieren und verstärkt in staatliche Fixed-Income-Papiere umzuschichten. Gleichzeitig sorgt die anhaltende Auseinandersetzung um die Unabhängigkeit der Federal Reserve und fiskalpolitische Belastungen für eine spürbare Verunsicherung am langen Ende der Zinskurve. Marktteilnehmer wägen ab, ob die geldpolitischen Restriktionen trotz konjunktureller Abkühlung aufrechterhalten werden müssen.",
+    "bearCase": "Sollten sich die Inflationsdaten als hartnäckiger erweisen als erwartet und fiskalische Defizite ungebremst steigen, droht ein empfindlicher Renditesprung am langen Ende, der die Refinanzierungskosten der Staaten massiv erhöht.",
     "hasDivergingNarratives": true,
-    "narrativeComparison": "Während optimistische Marktbeobachter die jüngenden Effizienzsprünge durch neue KI-Modelle als deflationären Segen für die globale Produktivität werten, warnen Fiskalexperten vor den destabilisierenden Kosten protektionistischer Abschottung und staatlicher Subventionswettläufe.",
+    "narrativeComparison": "Während Aktieninvestoren in panikartigen Reaktionen KI-Werte abstrafen und sich in Cash oder sichere Häfen flüchten, betonen Rentenmärkte primär das anhaltende Inflationsrisiko und die fiskalische Expansionspolitik.",
     "bullets": [
-      "US-Notenbank hält an restriktiver Zinspolitik fest und ignoriert exekutive Einflussnahme.",
-      "Flucht in sichere Häfen treibt Schweizer Franken und Yen nach Tech-Rոտ an.",
-      "Anleihemärkte fordern höhere Risikoprämien für langlaufende Staatspapiere angesichts globaler Handelskonflikte."
+      "US-Staatsanleihen profitieren kurzfristig von Fluchtkapital aus dem volatilen Technologiesektor.",
+      "Der anhaltende politische Druck auf die Notenbank erschwert die klare Kommunikation geldpolitischer Kurssetzungen.",
+      "Globale Investoren beobachten die fiskalischen Sekundäreffekte neuer gesetzlicher Ausgabenprogramme mit wachsender Skepsis."
     ],
     "symbol": "TVC:US10Y",
     "sources": [
       "WSJ Markets",
       "Financial Times",
-      "Handelsblatt"
+      "CNBC World"
     ],
     "verificationStatus": "Verifiziert"
   },
@@ -35,145 +35,145 @@
       "indicator": "US-Dollar & Liquidität (DXY)",
       "phase": "Restriktiv",
       "tone": "amber",
-      "detail": "Die anhaltende Zinsdifferenz und geopolitische Fluchtbewegungen stützen den Greenback, während globale Liquiditätsströme zunehmend fragmentiert werden."
+      "detail": "Der US-Dollar profitiert als sicherer Hafen von den jüngchten Tech-Unruhen, bleibt jedoch durch ungelöste Haushaltsfragen unter Beobachtung."
     },
     {
       "indicator": "Zinskurve (2Y/10Y Spread)",
       "phase": "Normalisierend",
       "tone": "green",
-      "detail": "Die Zinsstrukturkurve verlässt ihre tiefe Inversion, da der kurze Anleihebereich auf geldpolitische Härte und der lange Bereich auf fiskalische Risiken reagiert."
+      "detail": "Die Zinskurve steilt sich moderat an, da der Markt restriktivere Zinsen zur Inflationsbekämpfung einpreist."
     },
     {
       "indicator": "Kreditrisiko (High-Yield-Spreads)",
-      "phase": "Weit",
-      "tone": "amber",
-      "detail": "Spread-Ausweitungen bei zinssensitiven Unternehmen und Tech-Infrastrukturanbietern spiegeln eine gestiegene Risikoaversion wider."
+      "phase": "Sorglos",
+      "tone": "green",
+      "detail": "Ungeachtet der Korruption im Technologiesektor zeigen sich die Risikospreads bei Unternehmensanleihen bislang robust."
     },
     {
       "indicator": "Geopolitische Risikoprämie",
       "phase": "Erhöht",
       "tone": "red",
-      "detail": "Anhaltende maritime Störungen im Nahen Osten und neue Sabotageakte an kritischer Infrastruktur belasten die globalen Fracht- und Energiekosten."
+      "detail": "Sowohl der G20-Gipfel in Miami als auch neue Sabotageakte an kritischen Unterseefabeln halten die geopolitische Prämie hoch."
     }
   ],
   "worldNews": [
     {
-      "region": "GLOBAL · GIPFEL-DIPLOMATIE & HANDELSPOLITIK",
-      "title": "Das Ende des Globalismus: Der G20-Gipfel in Florida und die Fragmentierung des Welthandels",
-      "summary": "Auf dem G20-Gipfel in Florida proklamierte US-Vizepräsident J.D. Vance das offizielle Ende der Ära des Globalismus und forderte drastische protektionistische Maßnahmen sowie die Rückholung industrieller Wertschöpfungsketten.",
-      "contextExplanation": "Die ideologische Ausrichtung des diesjährigen G20-Gipfels markiert einen historischen Wendepunkt in der multilateralen Wirtschaftspolitik. Statt globaler Freihandelsabkommen dominieren bilaterale Druckmittel, wie das bevorstehende Handelsabkommen der USA mit Vietnam und die drastische Neuordnung von Lieferketten unter dem Deckmantel der nationalen Sicherheit. Die US-Regierung verstärkt ihren Druck auf multinationale Konzerne und signalisiert, dass protektionistische Zölle und lokale Produktionsquoten das neue Fundament der westlichen Wirtschaftspolitik bilden. Diese Politik führt zu einer systematischen Entkopplung und zwingt internationale Konzerne zu milliardenschweren, redundanten Investitionen in nationale Infrastrukturen.",
-      "longTermImpact": "Langfristig führt diese Politik zu permanent höheren Produktionskosten, einer regionalen Segmentierung von Lieferketten und einer strukturellen Verlangsamung des globalen BIP-Wachstums bei gleichzeitiger Stärkung lokaler Industrie-Subsidien.",
+      "region": "VEREINIGTE STAATEN · TECHNOLOGIE & KAPITALMÄRKTE",
+      "title": "Der tiefe Fall der KI-Infrastruktur: Marktkorrektur oder struktureller Wendepunkt?",
+      "summary": "Das Aufkommen des chinesischen Start-ups DeepSeek und harten Effizienzsprüngen löst an der Wall Street einen massiven Abverkauf bei Halbleiter- und Cloud-Titanen aus, während Großbanken gegensteuern.",
+      "contextExplanation": "Die Marktkapitalisierung von Giganten wie Nvidia erlitt herbe Rückschläge, nachdem neue Modellarchitekturen belegen, dass hochentwickelte KI-Funktionalitäten mit drastisch geringerer Rechenleistung und Hardware-Infrastruktur realisierbar sind. Jahrelang basierten die astronomischen Bewertungen der Halbleiterindustrie auf der Prämisse einer unelastischen, exponentiell steigenen Nachfrage nach massiven Rechenzentren. Investoren hinterfragen nun die Amortisationszeiten der getätigten Investitionen. Dennoch widersprechen führende Wall-Street-Analysten Panikreaktionen und verweisen auf strukturell robuste Margen und anhaltende Enterprise-Nachfrage.",
+      "longTermImpact": "Kapitalströme verlagern sich von reiner Hardware-Spekulation hin zu Software-Applikationen und Energieeffizienz-Lösungen. Die Bewertungsmultiplikatoren im Technologiesektor werden nachhaltig realistischer kalibriert.",
       "hasDivergingNarratives": true,
-      "narrativeComparison": "Während die US-Exekutive die Re-Industrialisierung als Triumph der Souveränität feiert, warnen internationale Handelsverbände und europäische Industrielle vor massiven Wohlstandsverlusten und einer unkontrollierten Eskalation protektionistischer Handelsbarrieren.",
+      "narrativeComparison": "Während Markt-Panikverkäufer einen fundamentalen Einbruch des KI-Superzyklus und Überkapazitäten befürchten, argumentieren institutionelle Bankhäuser, dass Kosteneffizienz die Implementierungsrate und die langfristige Marktdurchdringung von Künstlicher Intelligenz massiv beschleunigen wird.",
       "bullets": [
-        "Vance fordert auf dem G20-Gipfel die konsequente Abkehr von multilateralen Handelsstrukturen.",
-        "Geplantes Handelsabkommen zwischen den USA und Vietnam als Blaupause für bilaterale Abhängigkeiten.",
-        "Strukturelle Mehrkosten für multinationale Konzerne durch erzwungene Nearshoring-Strategien."
+        "Nvidia verzeichnet zweistellige Kursverluste im Zuge des Marktkawas",
+        "Wirtschaftsanalysten sehen den Ausverkauf als übertriebene Korrektur",
+        "Fokus verschiebt sich auf Software-Effizienz und reale Monetarisierung"
       ],
       "sources": [
-        "Handelsblatt",
         "Financial Times",
-        "Nikkei Asia"
+        "WSJ Markets",
+        "CNBC World"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     },
     {
-      "region": "EUROPA · CYBER-SICHERHEIT & KRITISCHE INFRASTRUKTUR",
-      "title": "Digitale Verwundbarkeit: Ransomware-Welle und Systemausfälle treffen europäische Konzerne",
-      "summary": "Eine Serie schwerer Cyberangriffe auf multinationale Nahrungsmittelkonzerne, Fluggesellschaften und Finanzdienstleister legt gravierende Sicherheitslücken in Europas digitaler Infrastruktur offen.",
-      "contextExplanation": "Die jüngsten Angriffe auf weltweite Konzerne wie Nestlé – begleitet von millionenschweren Erpressungsversuchen – sowie verheerende Datenlecks bei Fluggesellschaften wie Ryanair und Wizz Air verdeutlichen die Verletzlichkeit digitalisierter Dienstleistungs- und Logistiknetzwerke. Parallel dazu binden ungelöste IT-Sicherheitsvorfälle bei Finanzdienstleistern wie Principal Financial Millionen von US-Sparern von ihren Altersvorsorgen ab, was nun auch behördliche Untersuchungen nach sich zieht. Die zunehmende Professionalisierung krimineller Hackergruppen und staatlich gesteuerter APT-Akteure verwandelt Cybersicherheit von einem IT-Problem in ein makroökonomisches Systemrisiko, das zu massiven Transaktionskosten und Vertrauensverlusten in digitale Plattformen führt.",
-      "longTermImpact": "Unternehmen werden gezwungen sein, ihre IT-Budgets drastisch aufzustocken, was die Margen im Dienstleistungs- und Konsumgütersektor nachhaltig belastet und regulatorische Eingriffe erzwingt.",
+      "region": "EUROPA · INDUSTRIE & GEOPOLITIK",
+      "title": "Das neue EU-Sanktionsregime und die Erosion von Ex-Kanzler-Mandaten",
+      "summary": "Die EU-Staaten haben sich auf ein umfassendes Sanktionspaket geeinigt, das erstmals prominente europäische Ex-Politiker in russischen Aufsichtsräten ins Visier nimmt.",
+      "contextExplanation": "Mit der Verabschiedung des inzwischen 22. Sanktionspakets gegen Russland verschärft die Europäische Union den Druck auf verbliebene wirtschaftliche Verflechtungen. Im Fokus stehen dabei nicht mehr nur klassische Handelsgüter, sondern gezielt personelle Verflechtungen und Governance-Strukturen von Staatsnahen Unternehmen in Russland. Die Bestätigung durch die EU-Außenbeauftragte Kaja Kallas zeigt, dass Mandate von hochrangigen europäischen Persönlichkeiten, wie dem ehemaligen deutschen Bundeskanzler Gerhard Schröder bei russischen Konzerntöchtern, unmittelbar von Enteignungs- und Betätigungsverboten bedroht sind.",
+      "longTermImpact": "Das Vertrauen in die Unvereinbarkeit politischer Mandate mit autokratischen Regimen wird institutionell erzwungen. Europäische Unternehmen und Ex-Politiker müssen ihre internationalen Verflechtungen drastisch bereinigen.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Erpressungsversuche in dreistelliger Millionenhöhe bei führenden Konsumgüterkonzernen.",
-        "Hunderttausende Passagiere von gravierenden Datenpfählen im europäischen Luftverkehr betroffen.",
-        "Ausfall von Rentensystemen führt zu regulatorischen Notfallprüfungen durch das US-Arbeitsministerium."
+        "Einigung auf das 22. EU-Sanktionspaket gegen Russland erzielt",
+        "Ex-Kanzler Schröder steht konkret im Fokus der neuen Bestimmungen",
+        "Verschärfung der Compliance-Anforderungen für europäische Ex-Amtsträger"
       ],
       "sources": [
-        "The Guardian Business",
-        "BBC Business",
+        "Handelsblatt",
+        "NZZ International",
+        "Financial Times"
+      ],
+      "verificationStatus": "Verifiziert · 3 Quellen"
+    },
+    {
+      "region": "ASIEN · IMMOBILIENWIRTSCHAFT",
+      "title": "Chinas Immobilienkrise erreicht neue Dimensionen bei Branchenprimussen",
+      "summary": "Astronomische Verluste bei führenden chinesischen Projektentwicklern wie Vanke verstärken die systemischen Zweifel an der Stabilität des gesamten Sektors und der Wirksamkeit staatlicher Stützungen.",
+      "contextExplanation": "Die Veröffentlichung gigantischer Verlustzahlen durch ehemals als robust geltende Marktführer im chinesischen Immobiliensektor verdeutlicht, dass die Krise trotz diverser staatlicher Liquiditätsspritzen unaufhaltsam in den Kern des Finanzsystems vordringt. Da der Immobiliensektor traditionell als Fundament des chinesischen Binnenkonsums und der lokalen Staatsfinanzen diente, schränken diese Bilanzlöcher die Kreditvergabe und das private Vertrauen nachhaltig ein. Ökonomen warnen vor anhaltender Deflationsdynamik, da Pekings Interventionen bislang primär schadensbegrenzend statt strukturreformierend wirken.",
+      "longTermImpact": "Chinas Aktienmarkt bleibt international unattraktiv; das Modell des kreditfinanzierten Immobilienwachstums ist endgültig Geschichte, was strukturell niedriges Wachstum zementiert.",
+      "hasDivergingNarratives": true,
+      "narrativeComparison": "Während pessimistische Analysten einen unkontrollierten systemischen Flächenbrand befürchten, setzen Staatsnahe Institute auf eine kontrollierte Marktbereinigung und staatlich erzwungene Asset-Konsolidierung.",
+      "bullets": [
+        "Vanke meldet historische Milliardenverluste",
+        "Anhaltende Vertrauenskrise im chinesischen Immobiliensektor",
+        "Diskussion über Intensität und Timing staatlicher Rettungsmaßnahmen"
+      ],
+      "sources": [
+        "WSJ World",
+        "Financial Times",
         "Handelsblatt"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     },
     {
-      "region": "ASIEN · TECHNOLOGIE-GEOPOLITIK & KI-MARKT",
-      "title": "Der DeepSeek-Effekt und die Neubewertung globaler Halbleiter-Bewertungen",
-      "summary": "Der Durchbruch des chinesischen Start-ups DeepSeek erschüttert die Kapitalmärkte und entfacht eine fundamentale Debatte über die Profitabilität und Effizienz gigantischer KI-Infrastrukturinvestitionen.",
-      "contextExplanation": "Das Aufkommen extrem kosteneffizienter KI-Architekturen aus China hat zu einem historischen Kursrutsch bei westlichen Technologiegiganten und Chip-Produzenten geführt. Während die Börsen panikartig auf vermeintliche Überkapazitäten und sinkende Margen bei Hardware-Anbietern reagierten, zeigt sich in der Industrie eine tiefe strategische Zäsur. Die bisher unangefochtene Dominanz kapitalintensiver US-Modelle wird durch algorithmische Effizienzsprünge herausgefordert. Dies zwingt Technologiekonzerne dazu, ihre F&E-Strategien grundlegend zu überdenken und den Fokus von reiner Rechenleistung auf softwareseitige Optimierung zu verlegen.",
-      "longTermImpact": "Die Kapitalkosten für KI-Infrastruktur steigen bei gleichzeitiger Margenkompression für traditionelle Halbleiter-Hersteller, was die gesamte Tech-Bewertung an den Börsen nachhaltig reformiert.",
-      "hasDivergingNarratives": true,
-      "narrativeComparison": "Während kurzfristig orientierte Marktteilnehmer von einer Blase bei KI-Investitionen sprechen, argumentieren Brancheninsider, dass effizientere Modelle den Gesamtmarkt durch sinkende Anwendungskosten erst recht massiv expandieren lassen.",
-      "bullets": [
-        "Historischer Kurseinbruch bei führenden US-Chipwerten infolge des chinesischen Effizienzschubs.",
-        "Verlagerung des Fokus von reiner Hardware-Skalierung hin zu algorithmischer Software-Optimierung.",
-        "Verstärkte geopolitische Kontroversen um den Zugang zu Hochtechnologie-Halbleitern."
-      ],
-      "sources": [
-        "WSJ Markets",
-        "Financial Times",
-        "CNBC World"
-      ],
-      "verificationStatus": "Verifiziert · 3 Quellen"
-    },
-    {
-      "region": "GLOBAL · GEOPOLITIK & KRISENHERDE",
-      "title": "Eskalation in Osteuropa: Sprengstoff-Sabotage in Serbien und neue NATO-Sicherheitsarchitektur",
-      "summary": "Mysteriöse Explosionen in serbischen Rüstungsfabriken und anhaltende Sabotageakte gegen kritische europäische Infrastruktur zwingen die Staaten zu drastischen militärischen Schutzmaßnahmen.",
-      "contextExplanation": "Die verheerenden Detonationen in einer serbischen Sprengstofffabrik, die Dutzende Tote und Verletzte forderten, sowie fortgesetzte Angriffe auf Tiefseekabel und Kommunikationslinien im Ostseeraum offenbaren die neue Dimension hybrider Kriegführung in Europa. Geheimdienste und politische Entscheidungsträger untersuchen systematisch mögliche staatliche Urheberschaften aus dem osteuropäischen Raum. Als Reaktion darauf institutionalisieren die europäischen Staaten und die NATO den Schutz ihrer Verteidigungsindustrie und ihrer Logistikkorridore massiv, wodurch der Kontinent in einen dauerhaften Zustand erhöhter militärischer Vorsorge versetzt wird.",
-      "longTermImpact": "Die dauerhafte Absicherung von Rüstungsbetrieben und maritimen Netzen erfordert permanente, staatlich finanzierte Mehrausgaben, die den Druck auf öffentliche Haushalte in Europa weiter erhöhen.",
+      "region": "DEUTSCHLAND · MAKROÖKONOMIE",
+      "title": "Ifo-Institut dämpft Konjunkturhoffnungen: Deutsche Wirtschaft im zähen Übergang",
+      "summary": "Das Ifo-Institut hat seine Wachstumsprognosen für Deutschland erneut nach unten korrigiert. Hohe strukturelle Energiepreise und verhaltener Konsum bremsen die Erholung aus.",
+      "contextExplanation": "Die deutsche Industrie leidet unter einer toxischen Mischung aus dauerhaft erhöhten Energiebezugskosten im europäischen Vergleich, hartnäckiger regulatorischer Last und einer schwachen globalen Nachfrage nach Investitionsgütern. Während einige Sektoren von Rekordaktivitäten bei Fusionen und Übernahmen als Zielmarkt profitieren, stagniert der breite Mittelstand. Das veränderte Zinsumfeld und die schleppende private Konsumnachfrage führen dazu, dass der Konjunkturmotor trotz globaler Stabilisierungstendenzen in der Vormals-Wachstumslokomotive stottert.",
+      "longTermImpact": "Der Standort Deutschland verliert weiter an industrieller Substanz, während Kapital verstärkt in ausländische Märkte mit niedrigeren Energiekosten und flexibleren Regularien abfließt.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Dutzende Todesopfer und Verletzte nach massiven Explosionen in serbischen Rüstungsanlagen.",
-        "Verdacht auf gezielte Sabotage durch externe Akteure treibt die Sicherheitsvorkehrungen auf dem Balkan nach oben.",
-        "NATO weitet koordinierte Schutzmaßnahmen für strategische Industrie- und Kommunikationsknotenpunkte aus."
+        "Ifo senkt offizielle BIP-Prognosen für die kommenden Quartale",
+        "Hohe Energiepreise belasten energieintensive Branchen massiv",
+        "M&A-Aktivitäten treffen auf verhaltene organische Binnennachfrage"
       ],
       "sources": [
-        "Financial Times",
-        "NZZ International",
-        "WSJ World"
-      ],
-      "verificationStatus": "Verifiziert · 3 Quellen"
-    },
-    {
-      "region": "FINANZMÄRKTE · KRYPTO-REGULIERUNG & SCHATTENBANKEN",
-      "title": "Schattenfinanzierung im Visier: Kreml-nahes Fintech wäscht Milliarden über Stablecoins",
-      "summary": "Enthüllungen über ein kreml-nahes Fintech-Netzwerk, das über zehn Milliarden US-Dollar via USDT (Tether) zur Umgehung westlicher Sanktionen abwickelte, offenbaren die systemischen Risiken unregulierte Krypto-Infrastrukturen.",
-      "contextExplanation": "Der Einsatz von Stablecoins als liquider, grenzüberschreitender Ersatz für traditionelle Fiat-Zahlungsströme zeigt, wie effektiv sanktionierte Staaten westliche Finanzblockaden unterlaufen können. Das über das A7-Schema abgewickelte Volumen verdeutlicht, dass dezentrale digitale Assets längst als vollwertige Instrumente im geopolitischen Handelskrieg dienen. Internationale Aufsichtsbehörden stehen vor der Herausforderung, dass die anonyme oder pseudonyme Natur von Blockchain-Netzwerken bestehende geldwäschereifreie Kontrollmechanismen der traditionellen Bankenwelt systematisch umgeht.",
-      "longTermImpact": "Dieser Vorfall wird als Katalysator für radikal verschärfte globale Regulierungsstandards für Krypto-Börsen und Stablecoin-Emittenten wirken und die Einführung staatlicher digitaler Währungen (CBDCs) massiv beschleunigen.",
-      "hasDivergingNarratives": true,
-      "narrativeComparison": "Krypto-Befürworter betonen die finanzielle Inklusion und Transparenz der Blockchain-Ledger, während westliche Regulatoren und Geheimdienste in Stablecoins das primäre Einfallstor für illegale Kapitalströme und Sanktionsumgehung sehen.",
-      "bullets": [
-        "Über zehn Milliarden US-Dollar an Importfinanzierungen über das Tether-Netzwerk abgewickelt.",
-        "Umgehung westlicher Handelsembargos durch dezentrale, schwer kontrollierbare Stablecoin-Infrastrukturen.",
-        "Dringender Handlungsbedarf für Finanzwächter zur Durchsetzung internationaler Sanktionen im digitalen Raum."
-      ],
-      "sources": [
-        "Financial Times",
         "Tagesschau Wirtschaft",
-        "CNBC World"
+        "Handelsblatt",
+        "Financial Times"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     },
     {
-      "region": "ASIEN-PAZIFIK · IMMOBILIEN-SYSTEMIK & KONJUNKTUR",
-      "title": "Chinas Immobilienkrise vertieft sich: Multimilliardenschwere Verluste bei Branchenprimus Vanke",
-      "summary": "Rekordverluste beim chinesischen Top-Immobilienentwickler Vanke verschärfen die systemische Krise des Immobiliensektors und schüren neue Zweifel an der Wirksamkeit staatlicher Rettungspakete.",
-      "contextExplanation": "Die dramatischen Finanzzahlen von Vanke unterstreichen, dass die Immobilienkrise in der Volksrepublik keineswegs eingedämmt ist, sondern sich schleichend durch das gesamte Finanz- und Bankensystem frisst. Da der Sektor traditionell als wichtigster Motor für das Binnenwachstum und die lokale Finanzierung diente, hinterlässt der anhaltende Vertrauensverlust tiefe Spuren in der Konsumneigung der Bevölkerung. Trotz gezielter Liquiditätsspritzen der Zentralbank gelingt es Peking nicht, eine geordnete Restrukturierung der verschuldeten Riesenkonzerne herbeizuführen, ohne dabei das Risiko einer breiteren Bankenkrise heraufzubeschwören.",
-      "longTermImpact": "Der anhaltende Abschwung im Immobiliensektor beraubt China seines traditionellen Wachstumstreibers und zwingt die Regierung zu einer schmerzhaften, langfristigen Umstrukturierung der Binnenökonomie hin zu industrieller Hochtechnologie.",
+      "region": "GLOBAL · GEOPOLITIK & G20",
+      "title": "Das Duell in Miami: G20-Gipfel im Schatten des Ukraine-Konflikts",
+      "summary": "Der von den USA ausgetragene G20-Gipfel in Florida wird von geopolitischen Frontlinien dominiert, nachdem westliche Staaten die Hardline-Rhetorik Moskaus scharf verurteilten.",
+      "contextExplanation": "Das von der US-Exekutive dominierte Treffen der führenden Industrie- und Schwellenländer geriet zu einer diplomatischen Zerreißprobe. Die per Video zugeschaltete Rede der russischen Führung, die jegliche Aggression in Osteuropa bestritt, stieß bei europäischen Delegationen auf geschlossene Ablehnung. Der Gipfel offenbart die tiefe Fragmentierung der multilateralen Diplomatie, bei der Handelsfragen und Sicherheitsarchitekturen zunehmend untrennbar miteinander verschmelzen und konsensuale Abschlusserklärungen fast unmöglich machen.",
+      "longTermImpact": "Die institutionelle Wirksamkeit der G20 als globales Krisenforum erodiert weiter. Wirtschaftliche Allokationsentscheidungen basieren vermehrt auf bilateralen Block-Deals statt auf globalen Standards.",
+      "hasDivergingNarratives": true,
+      "narrativeComparison": "Die US-Gastgeber versuchen, den Fokus auf wirtschaftliche Pragmatik und bilaterale Handelsabkommen zu lenken, während europäische Staaten kompromisslos auf sicherheitspolitische Verurteilungen und die Einhaltung des Völkerrechts pochen.",
+      "bullets": [
+        "G20-Gipfel in Miami als Bühne für harte geopolitische Konfrontationen",
+        "Russische Videobeteiligung löst geschlossenen Protest Europas aus",
+        "Multilaterale Konsensfindung weicht transaktionalen Deals"
+      ],
+      "sources": [
+        "Financial Times",
+        "NZZ International",
+        "Handelsblatt"
+      ],
+      "verificationStatus": "Verifiziert · 3 Quellen"
+    },
+    {
+      "region": "GROSSBRITANNIEN · ENERGIEWIRTSCHAFT",
+      "title": "BPs Milliarden-Exit aus der Nordsee markiert Ende einer Ära",
+      "summary": "Der britische Energiekonern BP zieht sich nach sechzig Jahren mit einem Multi-Milliarden-Verkauf aus der Nordsee zurück und entfacht eine Grundsatzdebatte über die britische Energiesicherheit.",
+      "contextExplanation": "Die Entscheidung von BP, nordatlantische Öl- und Gasanlagen im Wert von über 3,6 Milliarden US-Dollar zu veräußern, spiegelt die strategische Neuausrichtung großer Energiefirmen wider, die Kapitalrenditen priorisieren und CO2-intensive Bestandsassets abstoßen. Für Großbritannien bedeutet dieser Schritt jedoch eine Vertiefung der Abhängigkeit von externen Energieimporten, da inländische Förderkapazitäten weiter schrumpfen. Kritiker warnen vor einer verfrühten De-Industrialisierung der heimischen Energieinfrastruktur vor dem Hintergrund ungelöster Netzstabilität.",
+      "longTermImpact": "Großbritanniens Versorgungssicherheit gerät unter zusätzlichen Druck; das Vakuum wird von spezialisierten Private-Equity-Fonds oder kleineren Playern gefüllt, während staatliche Aufsichtsbehörden strengere Auflagen fordern.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Massive Verluste bei Vanke als Fanal für anhaltende Zahlungsunfähigkeit im chinesischen Bausektor.",
-        "Belastung des lokalen Bankensystems durch uneinbringliche Kredite und toxische Projektfinanzierungen.",
-        "Auswirkungen auf die globale Rohstoffnachfrage durch gedämpfte Bautätigkeit in Asien."
+        "BP veräußert Nordsee-Portfolios in einem 3,6-Milliarden-Dollar-Deal",
+        "Rückzug nach sechs Jahrzehnten kontinuierlicher Förderung",
+        "Heftige politische Debatte über nationale Energiesouveränität entbrannt"
       ],
       "sources": [
-        "WSJ World",
-        "NZZ International",
-        "Nikkei Asia"
+        "BBC Business",
+        "Financial Times",
+        "The Guardian Business"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     }
@@ -182,58 +182,94 @@
     {
       "id": "card-1",
       "category": "equities",
-      "sectorLabel": "Industrielle Automatisierung & Robotertechnik",
-      "ticker": "TYO:6506",
-      "company": "Yaskawa Electric Corporation",
-      "direction": "Struktureller Trend",
+      "sectorLabel": "Industrie & Infrastruktur",
+      "ticker": "NYSE:IR",
+      "company": "Ingersoll Rand Inc.",
+      "direction": "Watchlist-Kandidat / Burggraben wächst / Struktureller Trend",
       "isPositive": true,
       "moatScore": 88,
-      "headline": "Der verlässliche Pfeiler der Fabrikautomation abseits des KI-Hypes",
-      "contextExplanation": "Während sich die globale Börsenaufmerksamkeit auf volatile Halbleiterwerte und kurzfristige Technologie-Rallyes richtet, vollzieht sich in der industriellen Fertigung eine stille Transformation. Yaskawa Electric profitiert als etablierter Hersteller von Servomotoren und Industrierobotern von der unaufhaltsamen Re-Industrialisierung und dem Aufbau lokaler Lieferketten in Nordamerika und Europa. Der anhaltende Druck auf Unternehmen, Effizienzgewinne zu realisieren und dem demografischen Fachkräftemangel zu begegnen, sichert eine konstant hohe Nachfrage nach automatisierter Präzisionsfertigung. Das Unternehmen agiert hierbei als klassischer Infrastruktur-Zulieferer der zweiten Runde, dessen Technologie in nahezu jeder modernen Produktionslinie verbaut ist.",
-      "thesis": "Bis 2031 steigen die weltweiten Investitionen in autonome Fabriken kontinuierlich, angetrieben durch den Zwang zur lokalen Produktion. Yaskawas tiefes Portfolio an Antriebstechnik und Robotik sichert dem Unternehmen eine unverzichtbare Rolle im globalen Industrie-Upgrade.",
-      "bearCase": "Trotz starker Marktposition ist das Segment zyklisch und reagiert empfindlich auf eine globale Abkühlung des verarbeitenden Gewerbes. Zudem besteht das Risiko, dass günstige Konkurrenz aus Asien margenstarke Kernmärkte unter Druck setzt.",
+      "headline": "Stille Industriepumpe profitiert von robuster globaler Fabrikautomation",
+      "contextExplanation": "Abseits des lauten KI- und Tech-Rauschens liefert Ingersoll Rand als unaufgeregter B2B-Spezialist essenzielle Kompressoren- und Vakuumtechnologien für die weltweite Prozessindustrie. Der Markt verlangt zunehmend nach energieeffizienten geschlossenen Kreisläufen, um steigenden CO2-Kosten zu begegnen. Das Unternehmen verfügt über eine exzellente Preissetzungsmacht bei Ersatzteilen und Serviceverträgen, was wiederkehrende Umsätze sichert. Durch gezielte Zukäufe im Bereich der Fluidtechnik stärkt der Konzern seine Margenbasis kontinuierlich. Langfristig profitiert der Industrieveteran von der globalen Diversifikation und De-Risking-Trends in der Lieferkette.",
+      "thesis": "Bis 2031 treiben strenge Effizienzstandards und der anhaltende Fabrikbau in Nordamerika und Europa den Bedarf an industrieller Kerninfrastruktur. Margenstarke Serviceverträge puffern zyklische Dellen zuverlässig ab.",
+      "bearCase": "Sollte sich die globale Industriekonjunktur spürbar abkühlen, droht temporärer Auftragsrückgang bei Neuanlagen. Auf dem aktuellen Bewertungsniveau ist ein Gros der Margenverbesserung bereits eingepreist.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Unverzichtbarer Zulieferer für globale Fabrik-Automatisierung",
-        "Hohe Nachfrage durch regionale Verlagerung von Produktionsstätten",
-        "Robuste B2B-Kundenbindung durch proprietäre Steuerungssoftware"
+        "Hoher Anteil an margenstarken Aftermarket-Erlösen",
+        "Schlüsselrolle bei industrieller Dekarbonisierung",
+        "Disziplinierte Kapitalallokation durch M&A"
       ],
       "sources": [
-        "Financial Times",
-        "Handelsblatt"
+        "CNBC World",
+        "Wall Street Journal"
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
+        42,
+        45,
         48,
+        47,
         51,
-        53,
-        56,
-        60,
-        63,
-        67,
-        71
+        55,
+        59,
+        64
       ]
     },
     {
       "id": "card-2",
       "category": "equities",
-      "sectorLabel": "Pharma & Medizintechnik",
-      "ticker": "NYSE:MDT",
-      "company": "Medtronic plc",
-      "direction": "Burggraben wächst",
+      "sectorLabel": "Pharma & Medtech",
+      "ticker": "NYSE:BMY",
+      "company": "Bristol Myers Squibb Co.",
+      "direction": "Burggraben wächst / Struktureller Turnaround",
       "isPositive": true,
-      "moatScore": 90,
-      "headline": "Infrastrukturelle Preissetzungsmacht im alternden globalen Gesundheitsmarkt",
-      "contextExplanation": "Medtronic besetzt als globaler Marktführer in der Medizintechnik eine unerschütterliche Position im medizinischen Ökosystem. Krankenhäuser und chirurgische Zentren weltweit sind auf die patentierten Implantate, chirurgischen Instrumente und Überwachungssysteme des Unternehmens angewiesen. Die demografische Alterung der Industrienationen sorgt für ein strukturell wachsendes Patientenvolumen, das unabhängig von kurzfristigen Konjunkturzyklen agiert. Durch langfristige Lieferverträge mit Klinikketten verfügt Medtronic über eine herausragende Preissetzungsmacht, die es dem Unternehmen erlaubt, steigende Materialkosten an den Endmarkt weiterzugeben.",
-      "thesis": "Die demografische Alterung garantiert in den kommenden fünf Jahren ein planbares, defensives Wachstum. Medtronics tiefe Integration in die klinische Infrastruktur macht das Unternehmen zu einem krisenresistenten Portfolio-Anker.",
-      "bearCase": "Regulatorische Hürden bei der Zulassung neuer Medizinprodukte sowie zunehmender Preisdruck durch staatliche Gesundheitssysteme können die Gewinnmargen dämpfen.",
+      "moatScore": 85,
+      "headline": "Pharmariese trotzt Patentklippe durch strategische Neuausrichtung in der Onkologie",
+      "contextExplanation": "Trotz kurzfristiger Enttäuschungen am Kapitalmarkt arbeitet Bristol Myers Squibb konsequent am Umbau seines Portfolios weg von auslaufenden Blockbustern hin zu innovativen CAR-T-Therapien und neuartigen Immunonkologika. Der enorme regulatorische Aufwand und die jahrzehntelange klinische Forschung bilden einen tiefen wirtschaftlichen Burggraben. Das Unternehmen investiert massiv in eigene Produktionskapazitäten für biotechnologische Wirkstoffe in Europa und den USA. Institutionelle Investoren schätzen die verlässlichen Cashflows, die auch in volatilem Marktumfeld stabile Dividenden ermöglichen.",
+      "thesis": "In den kommenden fünf Jahren zahlt sich die Pipeline-Diversifikation aus, wenn neue Krebs- und Herz-Kreislauf-Medikamente die wegbrechenden Umsätze älterer Patente vollständig kompensieren.",
+      "bearCase": "Klinische Rückschläge in der späten Phase wichtiger Medikamentenstudien können die Bewertung empfindlich treffen. Zudem belasten regulatorische Preisdiskussionen im US-Heimatmarkt die Margenperspektiven.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Globale Marktführerschaft bei kritischen medizinischen Geräten",
-        "Struktureller Rückenwind durch den demografischen Wandel",
-        "Hohe Wechselkosten für Krankenhäuser sichern langfristige Cashflows"
+        "Milliardenschwere Investitionen in Biotechnologie-Pipelines",
+        "Starke globale Vertriebsstrukturen für Spezialmedikamente",
+        "Attraktive Dividendenrendite als Puffer gegen Volatilität"
+      ],
+      "sources": [
+        "Handelsblatt",
+        "Financial Times"
+      ],
+      "verificationStatus": "Verifiziert",
+      "sparkline": [
+        50,
+        48,
+        46,
+        44,
+        47,
+        49,
+        52,
+        53
+      ]
+    },
+    {
+      "id": "card-3",
+      "category": "commodities",
+      "sectorLabel": "Agrarrohstoffe",
+      "ticker": "TVC:COFFEE",
+      "company": "Arabica-Kaffee-Future",
+      "direction": "Struktureller Preistrend / Klima-Flaschenhals",
+      "isPositive": false,
+      "moatScore": 81,
+      "headline": "Klimawandel und Handelsspannungen treiben Arabica-Kaffee auf historische Höchststände",
+      "contextExplanation": "Der globale Kaffeemarkt leidet unter permanenten Wetteranomalien in den traditionellen Anbauregionen Lateinamerikas sowie unter geopolitischen Handelsirritationen. Da Arabica-Bohnen extrem empfindlich auf Temperaturschwankungen reagieren, schrumpfen die globalen Lagerbestände seit Quartalen kontinuierlich. Spekulative und kommerzielle Marktteilnehmer preisen ein, dass die Angebotsseite langfristig nicht mit dem globalen Nachfrageplus Schritt halten kann. Große Getränkekonzern-Giganten müssen ihre Beschaffungsketten diversifizieren, was die strukturellen Kosten dauerhaft anhebt.",
+      "thesis": "Die strukturelle Verknappung von Hochland-Anbauflächen wird die Preisschwelle für Arabica dauerhaft auf einem historisch erhöhten Niveau verankern.",
+      "bearCase": "Unerwartet günstige Witterungsbedingungen in Brasilien könnten kurzfristig zu massiven Gewinnmitnahmen und plötzlichen Preiskorrekturen an den Terminbörsen führen.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
+      "bullets": [
+        "Sinkende globale Lagerbestände an den ICE-Börsen",
+        "Anbauverschiebungen durch langfristige Klimaveränderungen",
+        "Hohe Preissetzungsmacht entlang der Verarbeitungs- und Röstereikette"
       ],
       "sources": [
         "Wall Street Journal",
@@ -241,168 +277,126 @@
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
-        70,
-        72,
-        71,
-        74,
-        77,
-        76,
-        79,
-        83
-      ]
-    },
-    {
-      "id": "card-3",
-      "category": "commodities",
-      "sectorLabel": "Strategische Industriemetalle",
-      "ticker": "TVC:COPPER",
-      "company": "Kupfer-Spotmarkt (LME/COMEX)",
-      "direction": "Struktureller Trend",
-      "isPositive": true,
-      "moatScore": 85,
-      "headline": "Das fundamentale Engpassmetall für globale Elektrifizierung und Netzausbau",
-      "contextExplanation": "Kupfer bleibt das unverzichtbare physische Fundament der weltweiten Energiewende, des Aufbaus digitaler Infrastrukturen und der industriellen Elektrifizierung. Während kurzfristige makroökonomische Schwankungen den Preis temporär belasten, klafft langfristig eine fundamentale Lücke zwischen sinkenden globalen Erzgehalten in bestehenden Minen und rasant steigenden Bedarfszahlen. Neue Großprojekte erfordern jahrelange Genehmigungs- und Investitionszyklen, wodurch das Angebot strukturell starr bleibt. Industrielle Großverbraucher sichern sich physische Liefermengen zunehmend über langfristige Abnahmeverträge, um Versorgungsengpässe zu vermeiden.",
-      "thesis": "Der unaufhaltsame Ausbau von Stromnetzen und industrieller Automatisierung führt in den nächsten Jahren zu einem strukturellen Angebotsdefizit. Kupfer fungiert als verlässlicher Inflationsschutz und essenzieller Sachwert.",
-      "bearCase": "Eine stärkere als erwartete Konjunkturabkühlung in den großen Schwellenländern könnte die kurzfristige Nachfrage dämpfen und zu volatilen Preisrücksetzern führen.",
-      "hasDivergingNarratives": false,
-      "narrativeComparison": "",
-      "bullets": [
-        "Unverzichtbarer Rohstoff für Netzausbau und Elektrotechnik",
-        "Langwierige Genehmigungsverfahren für neue Minenprojekte begrenzen das Angebot",
-        "Physische Defizite stützen den langfristigen Preistrend"
-      ],
-      "sources": [
-        "Financial Times",
-        "Wall Street Journal"
-      ],
-      "verificationStatus": "Verifiziert",
-      "sparkline": [
-        60,
-        62,
-        59,
-        65,
+        30,
+        35,
+        40,
+        55,
         68,
-        73,
-        70,
-        76
+        75,
+        82,
+        90
       ]
     },
     {
       "id": "card-4",
       "category": "commodities",
-      "sectorLabel": "Globale Energieinfrastruktur",
-      "ticker": "NYMEX:NG",
-      "company": "US-Erdgas / LNG-Export-Proxy",
-      "direction": "Watchlist-Kandidat",
+      "sectorLabel": "Industriemetalle",
+      "ticker": "TVC:SILVER",
+      "company": "Silber-Spotmarkt",
+      "direction": "Industrielle Nachfrage / Technologiemetall",
       "isPositive": true,
-      "moatScore": 82,
-      "headline": "Regionale Preisschere und die neue Rolle von LNG als geopolitischer Anker",
-      "contextExplanation": "Der globale Markt für Flüssigerdgas (LNG) hat sich nach den Verwerfungen der Vorjahre auf einem strukturell höheren Preisniveau eingependelt. Nordamerikanische Produzenten und Exportinfrastruktur-Betreiber profitieren von der dauerhaften Entkopplung der europäischen und asiatischen Energiemärkte von russischen Pipeline-Lieferungen. Obwohl kurzfristige Wetterprognosen zu Preisschwankungen am Spotmarkt führen, treiben langfristige Exportverträge die Auslastung der Verflüssigungsterminals voran. Erdgas dient als verlässliche Brückentechnologie, um die volatile Einspeisung erneuerbarer Energien in industriellen Ballungsräumen auszugleichen.",
-      "thesis": "Die strukturelle Nachfrage nach flexiblem LNG zur Sicherung der industriellen Grundlast bleibt in Europa und Asien hoch. Nordamerikanische Exporteure mit gesicherten Kapazitäten profitieren von dauerhaften Margen.",
-      "bearCase": "Mildere Winter und rasch steigende Exportkapazitäten könnten global zu Überkapazitäten führen, die die Margen der Produzenten unter Druck setzen.",
+      "moatScore": 79,
+      "headline": "Silber zwischen Safe-Haven-Nachfrage und strukturellem Photovoltaik-Defizit",
+      "contextExplanation": "Silber hat sich von seiner reinen Rolle als Edelmetall gelöst und fungiert zunehmend als unverzichtbarer industrieller Rohstoff für die globale Energiewende. Insbesondere die Solarindustrie und die Elektronikfertigung absorbieren signifikante Anteile des jährlichen Minenangebots. Da Silber überwiegend als Nebenprodukt beim Abbau von Blei, Zink und Kupfer gewonnen wird, reagiert das Angebot träge auf steigende Preise. Das physische Defizit weitet sich aus, während institutionelle Investoren das Metall als Inflationsschutz und Krisenwährung absichern.",
+      "thesis": "Der unaufhaltsame Ausbau der Photovoltaik und moderne Elektronikfertigung garantieren bis 2030 ein strukturelles Nachfrageüberhang, das Minenproduzenten stützt.",
+      "bearCase": "Ein abrupter Zinsanstieg und ein starker US-Dollar können Silber kurzfristig unter starken Abwärtsdruck setzen, da spekulative Finanzinvestoren ihre Positionen abbauen.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Dauerhafte Verschiebung der globalen Handelsströme hin zu LNG",
-        "Hohe Auslastung der nordamerikanischen Export-Infrastruktur",
-        "Brückenfunktion für die industrielle Strom- und Wärmeversorgung"
+        "Strukturelles Marktdefizit durch Solar- und Elektronikbedarf",
+        "Unelastisches Minenangebot aufgrund von Nebenprodukt-Abhängigkeit",
+        "Doppelfunktion als Industrie- und monetäres Edelmetall"
       ],
       "sources": [
         "Wall Street Journal",
-        "Handelsblatt"
+        "NZZ International"
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
         55,
         58,
-        52,
-        50,
-        54,
+        60,
         59,
-        62,
-        65
+        63,
+        67,
+        71,
+        74
       ]
     },
     {
       "id": "card-5",
       "category": "equities",
-      "sectorLabel": "Finanzmarktinfrastruktur & Datenmonopole",
-      "ticker": "NYSE:SPGI",
-      "company": "S&P Global Inc.",
-      "direction": "Burggraben wächst",
+      "sectorLabel": "Finanzinfrastruktur",
+      "ticker": "NYSE:EFX",
+      "company": "Equifax Inc.",
+      "direction": "Monopolartiges Daten-Asset / B2B-Burggraben",
       "isPositive": true,
-      "moatScore": 95,
-      "headline": "Das unangefochtene B2B-Datenmonopol für globale Kapitalmärkte und Risikoprüfung",
-      "contextExplanation": "S&P Global kontrolliert als unverzichtbarer Daten- und Ratinganbieter einen der tiefsten Burggräben der globalen Finanzindustrie. Banken, Vermögensverwalter und Industrieunternehmen sind weltweit auf die Kreditratings, Benchmarks und Marktdaten des Unternehmens angewiesen, um regulatorische Vorgaben zu erfüllen und Kapital zu allokieren. Die zunehmende Komplexität globaler Finanzmärkte und ESG-Reporting-Standards verstärken den Bedarf an verifizierten, standardisierten Datenquellen. Das Geschäftsmodell zeichnet sich durch extrem hohe wiederkehrende Umsätze und eine bemerkenswerte Preissetzungsmacht aus.",
-      "thesis": "Die wachsende Komplexität der globalen Regulierung und die Notwendigkeit präziser Risikoanalysen sichern S&P Global stetig wachsendes, margenstarkes Geschäft über Konjunkturzyklen hinweg.",
-      "bearCase": "Strengere regulatorische Eingriffe in die Entgelte für Kreditratings sowie mögliche Haftungsrisiken bei Fehleinschätzungen stellen ständige operative Risiken dar.",
+      "moatScore": 91,
+      "headline": "Kreditbüro-Monopolist monetarisiert cloudbasierte Verifizierungs-Infrastruktur",
+      "contextExplanation": "Equifax kontrolliert gemeinsam mit wenigen Wettbewerbern das oligopolistische Fundament der US-Kredit- und Finanzdatenwirtschaft. Die vollständige Migration der IT-Infrastruktur in die Cloud erlaubt es dem Konzern, deutlich flexibler neue Datenprodukte für Betrugserkennung, Identitätsprüfung und Arbeitsverifikation anzubieten. Banken und Fintechs sind gleichermaßen auf die nahtlose API-Anbindung angewiesen, was die Kundenbindung extrem hoch hält. Trotz regulatorischer und zyklischer Schwankungen im Hypothekenmarkt wächst der wertschöpfende Bereich der Workforce Solutions kontinuierlich.",
+      "thesis": "In einer digitalisierten Finanzwelt, in der Betrugsprävention und Identitätsdiebstahl an Bedeutung gewinnen, wächst der Wert von Equifax's proprietären Datenbeständen exponentiell.",
+      "bearCase": "Strengere Datenschutzgesetze und das Risiko von Cyberangriffen auf hochsensible Verbraucherdaten bleiben permanente operationelle und regulatorische Risiken.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Starke oligopolistische Marktstellung bei Kreditratings und Finanzdaten",
-        "Hoher Anteil an wiederkehrenden Umsätzen durch langfristige Abonnements",
-        "Unverzichtbare Infrastruktur für institutionelle Portfoliosteuerung"
+        "Oligopolistische Marktstellung bei US-Kreditauskünften",
+        "Erfolgreiche Transformation zu datenbasierten B2B-Plattformen",
+        "Hohe Eintrittsbarrieren für neue Marktteilnehmer"
       ],
       "sources": [
-        "Financial Times",
-        "Wall Street Journal"
+        "Wall Street Journal",
+        "Financial Times"
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
+        60,
+        63,
+        65,
+        69,
+        72,
+        76,
         80,
-        83,
-        85,
-        88,
-        90,
-        92,
-        91,
-        95
+        85
       ]
     },
     {
       "id": "card-6",
       "category": "crypto",
-      "sectorLabel": "Digitale Settlement-Netzwerke",
-      "ticker": "CRYPTOCAP:USDC",
-      "company": "USD Coin (USDC / Circle)",
-      "direction": "Struktureller Trend",
+      "sectorLabel": "Digitale Infrastruktur",
+      "ticker": "NASDAQ:COIN",
+      "company": "Coinbase Global Inc.",
+      "direction": "Regulatorische Konsolidierung / Krypto-Infrastruktur",
       "isPositive": true,
-      "moatScore": 84,
-      "headline": "Regulatorisch konforme Stablecoins als institutionelle Brücke im globalen Zahlungsverkehr",
-      "contextExplanation": "Während unregulierte Krypto-Nischen stark schwanken, etabliert sich regulierte Stablecoin-Infrastruktur zunehmend als effizientes Werkzeug für grenzüberschreitende B2B-Zahlungen und institutionelles Settlement. USDC von Circle dient dabei als verlässlicher digitaler Dollar-Proxy, der nahtlos in traditionelle Bankensysteme und lizenzierte Finanzdienstleistungen integriert ist. Unternehmen nutzen die Blockchain-basierte Abwicklung, um Transaktionskosten und -zeiten im internationalen Handel drastisch zu senken, ohne das fundamentale Währungsrisiko volatiler Krypto-Assets eingehen zu müssen.",
-      "thesis": "Die zunehmende institutionelle Akzeptanz regulierter digitaler Dollars für den internationalen Handel treibt das Transaktionsvolumen stabil nach oben und festigt die Rolle von Stablecoins als modernes Settlement-Protokoll.",
-      "bearCase": "Strengere globale Regulierungsinitiativen oder die Einführung konkurrierender staatlicher CBDCs (Digitaler Euro/Dollar) könnten das Geschäftsmodell regulierter Emittenten einschränken.",
+      "moatScore": 83,
+      "headline": "Krypto-Börsenpionier institutionalisiert den Markt für digitale Asset-Verwahrung",
+      "contextExplanation": "Coinbase wandelt sich von einer reinen Handelsplattform für Privatanleger zu einem unverzichtbaren institutionellen Verwahrer und Infrastrukturanbieter für traditionelle Finanzinstitute. Die fortschreitende regulatorische Klärung in den USA und Europa spielt etablierten, compliant agierenden Akteuren in die Karten. Mit eigenen Layer-2-Netzwerken und Stablecoin-Beteiligungen sichert sich das Unternehmen margenstarke Transaktions- und Zinserträge abseits reiner Retail-Volatilität. Der Burggraben basiert auf strengen Compliance-Standards, die für traditionelle Banken als Goldstandard gelten.",
+      "thesis": "Die fortschreitende Tokenisierung traditioneller Finanzwerte (RWA) und institutionelle ETF-Zuflüsse machen Coinbase zum zentralen Clearing- und Verwahrhaus des digitalen Zeitalters.",
+      "bearCase": "Anhaltende regulatorische Reibungspunkte mit Aufsichtsbehörden sowie scharfer Preiswettbewerb im Spot-Handel belasten die Margen in Bärenphasen.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Wachsende Nutzung für effizienten, grenzüberschreitenden B2B-Zahlungsverkehr",
-        "Strikte regulatorische Compliance und Besicherung mit kurzfristigen US-Staatsanleihen",
-        "Reduzierung von Abwicklungszeiten im Vergleich zu traditionellen Korrespondenzbanken"
+        "Marktführer bei institutioneller Krypto-Verwahrung (Custody)",
+        "Starke Ertragsdiversifizierung durch Blockchain-Infrastruktur",
+        "Profitabler Betrieb trotz zyklischer Krypto-Märkte"
       ],
       "sources": [
-        "Financial Times",
-        "Tagesschau Wirtschaft"
+        "Wall Street Journal",
+        "CNBC World"
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
-        50,
-        53,
-        57,
+        35,
+        45,
+        40,
+        52,
         61,
-        66,
-        70,
-        75,
-        80
+        58,
+        69,
+        77
       ]
     }
   ],
   "recentHistory": [
-    "Blackstone Inc.",
-    "Solana Network",
-    "Eaton Corporation plc",
-    "Johnson & Johnson",
-    "Platin-Spotmarkt",
-    "Uran-Futures (U3O8)",
     "Intercontinental Exchange, Inc.",
     "Coinbase Global, Inc.",
     "Sika AG",
@@ -421,15 +415,15 @@
     "Kupfer-Spotmarkt (LME/COMEX)",
     "US-Erdgas / LNG-Export-Proxy",
     "S&P Global Inc.",
-    "USD Coin (USDC / Circle)"
+    "USD Coin (USDC / Circle)",
+    "Ingersoll Rand Inc.",
+    "Bristol Myers Squibb Co.",
+    "Arabica-Kaffee-Future",
+    "Silber-Spotmarkt",
+    "Equifax Inc.",
+    "Coinbase Global Inc."
   ],
   "recentWorldTopics": [
-    "Der Zinskonflikt zwischen Notenbank und Exekutive als Zerreißprobe für das US-Finanzsystem",
-    "Das Mercedes-Zukunftspaket und der schleichende Abschied von der 35-Stunden-Woche",
-    "Der DeepSeek-Effekt: Technologische Effizienzsprünge erschüttern die US-Techbörsen",
-    "Anhaltende Reederei-Skepsis: Rotes Meer bleibt für globale Containerflotten tabu",
-    "NATO institutionalisiert kooperative Abwehr nach Sabotage von Tiefseekabeln",
-    "Vanke-Verluste vertiefen systemische Krise im chinesischen Immobiliensektor",
     "Der plötzliche Ölpreissturz nach der Nahost-Wende und das Ende der iranischen Export-Prämie",
     "Netflix bricht das alte TV-Monopol: Der Milliarden-Coup um die Fußball-Weltmeisterschaften",
     "Volkswagen transformiert die 'Gläserne Manufaktur': Vom Automobil zum Chip-Design",
@@ -447,6 +441,12 @@
     "Der DeepSeek-Effekt und die Neubewertung globaler Halbleiter-Bewertungen",
     "Eskalation in Osteuropa: Sprengstoff-Sabotage in Serbien und neue NATO-Sicherheitsarchitektur",
     "Schattenfinanzierung im Visier: Kreml-nahes Fintech wäscht Milliarden über Stablecoins",
-    "Chinas Immobilienkrise vertieft sich: Multimilliardenschwere Verluste bei Branchenprimus Vanke"
+    "Chinas Immobilienkrise vertieft sich: Multimilliardenschwere Verluste bei Branchenprimus Vanke",
+    "Der tiefe Fall der KI-Infrastruktur: Marktkorrektur oder struktureller Wendepunkt?",
+    "Das neue EU-Sanktionsregime und die Erosion von Ex-Kanzler-Mandaten",
+    "Chinas Immobilienkrise erreicht neue Dimensionen bei Branchenprimussen",
+    "Ifo-Institut dämpft Konjunkturhoffnungen: Deutsche Wirtschaft im zähen Übergang",
+    "Das Duell in Miami: G20-Gipfel im Schatten des Ukraine-Konflikts",
+    "BPs Milliarden-Exit aus der Nordsee markiert Ende einer Ära"
   ]
 }
