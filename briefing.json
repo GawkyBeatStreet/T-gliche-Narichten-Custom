@@ -1,201 +1,352 @@
 {
-  "generatedAt": "2027-01-01T13:11:11.183Z",
-  "lastUpdated": "01.01.2027, 14:11 Uhr",
-  "attemptDate": "2027-01-01",
-  "completedDate": "2027-01-01",
+  "generatedAt": "2027-01-02T11:44:50.645Z",
+  "lastUpdated": "02.01.2027, 12:44 Uhr",
+  "attemptDate": "2027-01-02",
+  "completedDate": "2027-01-02",
   "sectionsDone": {
     "world": true,
     "cards": true,
     "overview": true
   },
-  "isWeekendEdition": false,
-  "morningSynthesis": "Zum Jahresauftakt 2027 erschüttert der Aufstieg der KI-Modelle von DeepSeek die globalen Tech-Märkte und löst eine markante Neubewertung von Halbleiter- und Infrastrukturwerten aus. Parallel dazu heizt Washington den Handelskonflikt mit der Anhebung der Autozölle auf kanadische Importe auf 35 Prozent weiter an, während geopolitische Brandherde im Nahen Osten und in Ostafrika die Risikoprämien an den Rohstoffmärkten hoch halten.",
+  "isWeekendEdition": true,
+  "morningSynthesis": "Die Märkte starten in das Jahr 2027 unter dem massiven Druck einer militärischen Eskalation im Nahen Osten und technologischer Erschütterungen im KI-Sektor. Anleihen und Risikoassets spiegeln die Neubewertung geopolitischer und struktureller Risiken wider.",
   "intermarket": {
-    "title": "Kapitalflüsse im Schatten des Tech-Schocks und eskalierender Handelskonflikte",
-    "summary": "Die Verwerfungen an den Aktienmärkten durch den DeepSeek-Einschlag treiben Kapital in klassische sichere Häfen wie den Schweizer Franken und den japanischen Yen. Gleichzeitig reagieren die Anleihenmärkte sensibel auf die Aussicht auf einen protektionistisch motivierten Handelskrieg und anhaltende geopolitische Spannungen.",
-    "contextExplanation": "Investoren müssen zum Jahresbeginn 2027 mit einer fundamentalen Neubewertung von Wachstums- und Risikoprämien umgehen. Der plötzliche Kurseinbruch bei US-KI-Größen wie Nvidia strahlt auf die globalen Indizes aus, während makroökonomische Daten durch das Auslaufen von Tanksubventionen in Europa und neue US-Zölle auf kanadische Fahrzeuge zusätzlich belastet werden. Anleihen bleiben ein umkämpftes Terrain, da die Inflationsrisiken durch protektionistische Maßnahmen und gestiegene Energiepreise nicht gebannt sind.",
-    "bearCase": "Sollte sich die Panik im Technologiesektor als Vorbote einer breiteren Liquiditätsverknappung erweisen und der Zollstreit zwischen den USA und Kanada unkontrolliert eskalieren, droht ein massiver globaler Nachfrageschock bei gleichzeitig hartnäckigen Inflationsraten.",
+    "title": "Kapitalflüsse im Schatten der Nahost-Eskalation und des AI-Routs",
+    "summary": "Staatsanleihen und sichere Häfen verzeichnen Zuflüsse, während Risikoanlagen unter der neuen geopolitischen und technologischen Unsicherheit leiden.",
+    "contextExplanation": "Die Wiederaufnahme direkter militärischer Auseinandersetzungen im Nahen Osten zwingt institutionelle Investoren zu einer schnellen Neubewertung von Inflationsrisiken durch steigende Energiepreise. Gleichzeitig sorgt der durch disruptive KI-Modelle ausgelöste Einbruch bei Technologie-Werten für eine Umschichtung von Liquidität in liquide, bonitätsstarke Staatsanleihen. Die Notenbanken stehen vor dem Dilemma, zwischen konjunktureller Stützung und der Kontrolle importierter Preissteigerungen zu navigieren. Langläufer spiegeln diese asymmetrischen Risiken wider, da die Risikoprämien für Lieferketten- und Rohstoffschocks spürbar anziehen.",
+    "bearCase": "Eine unkontrollierte Ausweitung des Konflikts treibt die Energiepreise nachhaltig in Richtung dreistelliger Notierungen, zwingt die Notenbanken zu unerwarteten Zinsschritten und bricht das Vertrauen in die globale Liquiditätsarchitektur.",
     "hasDivergingNarratives": true,
-    "narrativeComparison": "Während Aktieninvestoren in Panik geraten und defensive Häfen aufsuchen, wägen Rentenmärkte noch ab, ob die deflationären Effekte eines billigeren KI-Wettbewerbs oder die inflationären Effekte neuer Zölle und geopolitischer Energiekrisen überwiegen.",
+    "narrativeComparison": "Während Aktienmärkte den Nachhall des DeepSeek-Schocks verarbeiten und Wachstumsfantasien dämpfen, fokussieren sich Anleihemärkte primär auf die physische Bedrohung der Energieversorgung im Golf und die daraus resultierenden Fiskal- und Inflationslasten.",
     "bullets": [
-      "US-Regierung erhöht Einfuhrzölle auf kanadische Autos und Autoteile auf 35 Prozent.",
-      "DeepSeek-Modell löst weltweiten Ausverkauf bei KI-Infrastruktur und Halbleitern aus (Nvidia minus 16 Prozent).",
-      "Sicherer Hafen: Schweizer Franken und japanischer Yen legen nach Tech-Schock deutlich zu."
+      "Erneute Luftschläge gegen iranische Energieinfrastruktur treiben die Risikoprämien an den Rohstoffmärkten.",
+      "Sichere Häfen wie der Schweizer Franken und der Yen verzeichnen verstärkte Kapitalzuflüsse.",
+      "Die Renditen zehnjähriger US-Staatsanleihen reagieren volatil auf die widersprüchlichen Signale zwischen Inflationsangriffen und Safe-Haven-Käufen."
     ],
     "symbol": "TVC:US10Y",
     "sources": [
-      "WSJ Markets",
+      "WSJ",
       "Financial Times",
-      "CNBC World"
+      "Handelsblatt"
     ],
     "verificationStatus": "Verifiziert"
   },
   "macroRegime": [
     {
       "indicator": "US-Dollar & Liquidität (DXY)",
-      "phase": "Neutral",
+      "phase": "Restriktiv",
       "tone": "amber",
-      "detail": "Die Flucht in sichere Häfen stützt den Dollar, während geldpolitische Unwägbarkeiten für anhaltende Seitwärtsbewegungen sorgen."
+      "detail": "Die Nachfrage nach sicheren Häfen stützt den Greenback, während restriktive Zentralbankperspektiven die globale Liquidität verknappen."
     },
     {
       "indicator": "Zinskurve (2Y/10Y Spread)",
-      "phase": "Steiler werdend",
+      "phase": "Normalisierend",
       "tone": "green",
-      "detail": "Laufzeitprämien steigen infolge von Handelskonflikten und fiskalischen Belastungen moderat an."
+      "detail": "Die Versteilerung der Kurve reflektiert die langfristigen Inflationsrisiken durch geopolitische Schocks im Energiesektor."
     },
     {
       "indicator": "Kreditrisiko (High-Yield-Spreads)",
-      "phase": "Sorglos",
-      "tone": "green",
-      "detail": "Ungeachtet der Tech-Korrektur zeigen sich Unternehmensanleihen und Kreditmärkte vorerst robust."
+      "phase": "Weit",
+      "tone": "red",
+      "detail": "Zunehmende Ausfallrisiken im zinssensitiven Bereich und bei Unternehmen mit hohem Refinanzierungsbedarf weiten die Spreads aus."
     },
     {
       "indicator": "Geopolitische Risikoprämie",
       "phase": "Erhöht",
       "tone": "red",
-      "detail": "Drohende US-Schläge im Nahen Osten und anhaltende Frachtrisiken halten die Energiekosten volatil."
+      "detail": "Die direkte kriegerische Eskalation im Nahen Osten führt zu massiven Verzerrungen in der Schifffahrt und bei Energielieferungen."
     }
   ],
   "worldNews": [
     {
-      "region": "NORDAMERIKA · HANDELSPOLITIK",
-      "title": "Washington verschärft Zölle auf kanadische Autos auf 35 Prozent",
-      "summary": "Die US-Regierung hebt die Einfuhrzölle auf kanadische Fahrzeuge und Autoteile von 25 auf 35 Prozent an und beruft sich dabei auf nationale Sicherheitsinteressen.",
-      "contextExplanation": "Die von Präsident Trump angeordnete Eskalation trifft den eng verflochtenen nordamerikanischen Automobilmarkt im Kern. Ottawa wertet diesen Schritt als offenen Bruch bestehender Handelsabkommen und kündigt spürbare Gegenmaßnahmen an. Experten sehen darin den Auftakt zu einer neuen, unberechenbaren Phase protektionistischer US-Handelspolitik. Insbesondere die Zuliefererstrukturen geraten unter enormen Margendruck, da grenzüberschreitende Produktionsketten künstlich verteuert werden. Die Maßnahme verdeutlicht, dass wirtschaftliche Integration zunehmend geopolitischen und sicherheitspolitischen Erwägungen untergeordnet wird.",
-      "longTermImpact": "Langfristig zwingt dieser Schritt Automobilkonzerne zu kostspieligen Restrukturierungen ihrer Lieferketten hin zu rein nationalen Produktionsstandorten. Für Anleger bedeutet dies steigende Kapitalkosten und sinkende Margen im gesamten nordamerikanischen Mobilitätssektor.",
+      "region": "NAHER OSTEN · GEOPOLITISCHE ESKALATION",
+      "title": "Die neue Frontlinie: Militärische Eskalation im Iran bricht alte Sicherheitsarchitekturen auf",
+      "summary": "Mit gezielten Luftschlägen und dem Einsatz schwerer Munition gegen iranische Nuklear- und Industrieanlagen haben die USA und Israel eine drastische Eskalationsspirale in Gang gesetzt.",
+      "contextExplanation": "Die jüngsten Angriffe auf iranische Kernanlagen und die politischen Führungsebenen markieren einen qualitativen Sprung in der Nahost-Politik. Teheran reagierte unmittelbar mit asymmetrischen Vergeltungsschlägen gegen regionale Energieinfrastrukturen und alliierte Nachbarstaaten. Dieser offene Konflikt demonstriert das Scheitern bisheriger Eindämmungsstrategien und offenbart die Verwundbarkeit globaler Lieferketten in der Golfregion. Die systemische Verflechtung von politischem Machtanspruch und physischer Rohstoffsicherung führt zu einer permanenten Krisenprämie an den Energiemärkten. Langfristig zwingt diese Dynamik Industrienationen zu einer radikalen Überprüfung ihrer strategischen Abhängigkeiten im Nahen Osten.",
+      "longTermImpact": "Energintensive Industrien in Europa und Asien müssen ihre Beschaffungswege dauerhaft diversifizieren. Die Risikoprämien für Rohöl und Logistik bleiben auf absehbare Zeit strukturell erhöht.",
       "hasDivergingNarratives": true,
-      "narrativeComparison": "Während das Weiße Haus den Schritt als notwendige Schutzmaßnahme zur Verteidigung nationaler Industrien gegen unfaire Außenkonkurrenz feiert, werten kanadische Offizielle und Ökonomen ihn als willkürlichen Protektionismus, der die Inflation anheizt und die regionale Wettbewerbsfähigkeit schwächt.",
+      "narrativeComparison": "Während westliche Regierungen von einer notwendigen Präventivmaßnahme zur Verhinderung nuklearer Proliferation sprechen, verurteilen regionale Akteure den Schlag als völkerrechtswidrige Aggression, die die Stabilität des gesamten Nahen Ostens gefährdet.",
       "bullets": [
-        "Erhöhung der Zölle von 25 auf 35 Prozent auf Autos und Autoteile",
-        "Begründung durch Washington mit nationalen Sicherheitsrisiken",
-        "Kanadische Regierung droht mit spürbaren Retaliationsmaßnahmen"
+        "Einsatz schwerer bunkerbrechender Waffensysteme gegen Nuklearanlagen in Natans",
+        "Massive Flugannullierungen und Beeinträchtigungen im internationalen Luftverkehr am Golf",
+        "Unmittelbare Reaktionen der Rohölmärkte auf drohende Versorgungsengpässe"
       ],
       "sources": [
-        "WSJ World",
+        "Financial Times",
+        "Handelsblatt",
+        "NZZ International"
+      ],
+      "verificationStatus": "Verifiziert · 3 Quellen"
+    },
+    {
+      "region": "ASIEN · TECHNOLOGIE & INDUSTRIE",
+      "title": "Strukturwandel im Reich der Mitte: Multinationale Konzerne unter härterem Binnen-Druck",
+      "summary": "Ausländische Traditionsmarken und Industriekonzerne geraten in China durch erstarkende einheimische Wettbewerber und eine veränderte Konsumentenpsychologie massiv unter Druck.",
+      "contextExplanation": "Der chinesische Markt durchläuft eine fundamentale Transformation weg von einem unkritischen Expansionsraum für westliche Premium-Produkte hin zu einem hochgradig wettbewerbsintensiven Binnenmarkt. Lokale Technologie- und Konsumgüterkonzerne bieten technologisch gleichwertige oder überlegene Alternativen zu Bruchteilen der Kosten an. Gleichzeitig reagieren chinesische Verbraucher preissensitiver und anspruchsvoller auf globale Marketingversprechen. Dies zwingt westliche Konzernzentralen zu drastischen Restrukturierungen ihrer Asien-Strategien, da die bisherigen Margen-Treiber in China nachhaltig erodieren. Der strukturelle Margenverlust in dieser Region schlägt direkt auf die globalen Bilanzen durch.",
+      "longTermImpact": "Multinationale Unternehmen müssen ihre Lieferketten und F&E-Zentren vollständig lokalisieren ('In China für China'), um im Wettbewerb zu bestehen. Dies reduziert die globalen Skaleneffekte alter Geschäftsmodelle.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
+      "bullets": [
+        "Drastischer Rückgang der traditionellen Margen für westliche Konsumgüterhersteller in China",
+        "Verstärkter Innovationsdruck durch agile, lokal verankerte Wettbewerber",
+        "Notwendigkeit zur Entflechtung globaler Produktionsstrukturen"
+      ],
+      "sources": [
+        "Financial Times",
+        "Nikkei Asia",
+        "WSJ World"
+      ],
+      "verificationStatus": "Verifiziert · 3 Quellen"
+    },
+    {
+      "region": "NORDAMERIKA · HANDELSPOLITIK",
+      "title": "Protektionismus als Dauermodus: Washington verschärft Zölle und Marktabschottung",
+      "summary": "Mit drastischen Zollerhöhungen auf nordamerikanische Automobilimporte und dem vollständigen Ausschluss chinesischer Fahrzeuge setzt die US-Regierung auf kompromisslose Industriepolitik.",
+      "contextExplanation": "Die Ausweitung protektionistischer Maßnahmen, insbesondere die Anhebung von Autozöllen auf kanadische Importe und der gesetzliche Bann chinesischer Fahrzeuge bis 2042, dokumentiert die Abkehr von multilateralen Handelsregeln. Diese protektionistischen Interventionen zielen darauf ab, heimische Industriezweige und Arbeitsplätze künstlich zu schützen, führen jedoch zu signifikanten Ineffizienzen in hochintegrierten regionalen Lieferketten. Automobilhersteller im US-Nachbarkonzern stehen vor enormen logistischen und kalkulatorischen Hürden. Die Fragmentierung des nordamerikanischen Marktes erhöht die Produktionskosten und treibt langfristig die Endverbraucherpreise.",
+      "longTermImpact": "Die nordamerikanische Automobilindustrie verliert an globaler Wettbewerbsfähigkeit, da protektionistische Schutzmauern technologische Innovationszyklen verlangsamen und Lieferketten verteuern.",
+      "hasDivergingNarratives": true,
+      "narrativeComparison": "Die US-Administration argumentiert mit nationaler Sicherheit und dem Schutz kritischer Infrastruktur vor digitaler und industrieller Spionage, während Handelspartner von unzulässigen Markteingriffen und Protektionismus sprechen.",
+      "bullets": [
+        "Erhöhung der Zölle auf kanadische Automobile und Autoteile auf 35 Prozent",
+        "Gesetzliches Verbot des Verkaufs chinesischer Fahrzeuge in den USA bis mindestens 2042",
+        "Zunehmende Störung des US-kanadischen Freihandelsabkommens"
+      ],
+      "sources": [
         "CNBC World",
+        "BBC Business",
         "The Guardian Business"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     },
     {
-      "region": "ASIEN · TECHNOLOGIE & KAPITALMÄRKTE",
-      "title": "DeepSeek-Schock erschüttert globale Halbleiter- und KI-Werte",
-      "summary": "Der überraschende Erfolg eines neuen KI-Modells des chinesischen Start-ups DeepSeek löst einen massiven Kurssturz an den US-Börsen aus.",
-      "contextExplanation": "Der unerwartete technologische Durchbruch aus China traf den US-Technologiesektor unvorbereitet und ließ Leitindizes wie die Nasdaq empfindlich sinken. Vor allem die bisher unangefochtenen Giganten der KI-Infrastruktur verzeichneten zweistellige prozentuale Kursverluste, da Investoren das bisherige Geschäftsmodell massiver, kapitalintensiver Rechenzentren infrage stellen. Das Ereignis markiert einen potenziellen Wendepunkt: Günstigere und effizientere Trainingsmethoden könnten die hohen Eintrittsbarrieren und Margen der etablierten Halbleiter-Monopole nachhaltig erodieren. Gleichzeitig flüchteten Anleger fluchtartig in traditionelle sichere Häfen wie den japanischen Yen und den Schweizer Franken.",
-      "longTermImpact": "In den kommenden ein bis drei Jahren wird dieser Wettbewerbsschub zu einer drastischen Effizienzsteigerung bei KI-Anwendungen führen, während die Bewertungsmultiplikatoren von Hardware-Monopolisten dauerhaft sinken könnten.",
-      "hasDivergingNarratives": true,
-      "narrativeComparison": "Während Panikverkäufer an den Börsen das Ende des US-Technologie-Superzyklus und eine Margenkrise befürchten, argumentieren Tech-Analysten, dass die fundamentale Nachfrage nach Rechenleistung robust bleibt und der Preisverfall letztlich die breite kommerzielle Adoption beschleunigt.",
+      "region": "EUROPA · ENERGIE & INFLATION",
+      "title": "Energetische Belastungsprobe: Verbraucherpreise steigen durch strukturelle Kostenfaktoren",
+      "summary": "Der Jahreswechsel bringt für Millionen europäische Haushalte drastische Energiepreissteigerungen, da staatliche Subventionen auslaufen und Netzentgelte steigen.",
+      "contextExplanation": "Das Auslaufen temporärer Entlastungsinstrumente wie Tankrabatte und staatlicher Preisdeckel führt zu einer abrupten Normalisierung der Energiekosten für Endverbraucher. Gleichzeitig erfordern notwendige Investitionen in die Modernisierung und Dekarbonisierung der Netzinfrastruktur höhere Entgelte, die direkt auf die Energierechnungen durchschlagen. Obwohl Regierungen mit zielgerichteten Direktauszahlungen gegensteuern, bleibt die strukturelle Belastung für einkommensschwache Haushalte hoch. Dies dämpft die private Konsumnachfrage in der Eurozone spürbar und erschwert den Zentralbanken die geldpolitische Steuerung in einem Umfeld hartnäckiger Inflation.",
+      "longTermImpact": "Die dauerhaft höheren Energiekosten zwingen energieintensive Industrien in Europa zu permanenten Effizienzsteigerungen oder zur Verlagerung von Produktionseinheiten in kostengünstigere Regionen.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
       "bullets": [
-        "Nasdaq führt Kursverluste an; Nvidia verzeichnet deutliche Abschläge",
-        "Flucht von Investoren in sichere Häfen wie Schweizer Franken und Yen",
-        "Zweifel an der Nachhaltigkeit extrem hoher Infrastruktur-Investitionen"
+        "Signifikanter Anstieg der Gas- und Strompreise für britische und kontinentaleuropäische Haushalte",
+        "Debatte über die Wirksamkeit neuer staatlicher Spritpreisdeckel ab Januar",
+        "Anhaltender Druck auf die privaten Haushaltsbudgets durch kumulierte Inflationseffekte"
       ],
       "sources": [
-        "WSJ Markets",
-        "Financial Times",
-        "Tagesschau Wirtschaft"
+        "BBC Business",
+        "Tagesschau Wirtschaft",
+        "Handelsblatt"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     },
     {
-      "region": "EUROPA · ENERGIE & WIRTSCHAFTSPOLITIK",
-      "title": "Großbritanniens Energiepreise springen zum Jahreswechsel drastisch nach oben",
-      "summary": "Millionen britische Haushalte spüren die volle Wucht einer um 26 Prozent erhöhten Regulierungs-Preisobergrenze für Gas und Strom.",
-      "contextExplanation": "Das Auslaufen früherer Subventionsmechanismen und anhaltende strukturelle Defizite in der britischen Energieversorgung führen zu einer massiven Belastung der Verbraucher und der heimischen Wirtschaft. Zugleich treibt der elektrifizierte Verkehr und der wachsende Strombedarf von Rechenzentren den Gesamtverbrauch im dritten Jahr in Folge nach oben. Die britische Regierung steht vor dem Dilemma, ambitionierte Klimaziele und grüne Transformationen mit der akuten Notwendigkeit von Preiskontrollen und Netzsicherheit in Einklang zu bringen. Viele Haushalte schränken ihren Energieverbrauch drastisch ein, was den Binnenkonsum dämpft.",
-      "longTermImpact": "Die dauerhaft hohen Energiekosten belasten die britische Wettbewerbsfähigkeit im internationalen Vergleich und zwingen zu massiven Infrastrukturinvestitionen in die Netzsicherheit.",
-      "hasDivergingNarratives": false,
-      "narrativeComparison": "",
+      "region": "GLOBAL · MARKT-VOLATILITÄT",
+      "title": "Das Ende der Euphorie: KI-Disruption und Sektor-Rotation erschüttern Börsen",
+      "summary": "Der technologische Durchbruch neuer, hocheffizienter KI-Modelle aus Asien hat eine schwere Korrektur bei etablierten westlichen Halbleiter- und Technologiekonzernen ausgelöst.",
+      "contextExplanation": "Der sogenannte DeepSeek-Schock hat fundamentale Zweifel an den bisherigen Bewertungsmodellen und den astronomischen CAPEX-Plänen westlicher KI-Titanen genährt. Die Erkenntnis, dass hochentwickelte künstliche Intelligenz mit einem Bruchteil der bisher benötigten Rechenleistung und Hardware-Infrastruktur trainiert werden kann, traf den Markt unvorbereitet. In der Folge kam es zu massiven Kursverlusten bei führenden Chipherstellern und Infrastrukturanbietern. Anleger schichten Kapital um in defensive Sektoren und sichere Häfen wie den japanischen Yen oder den Schweizer Franken, was die Volatilität an den globalen Aktienmärkten zum Jahresauftakt drastisch erhöht.",
+      "longTermImpact": "Die Kapitalkosten für KI-Infrastrukturprojekte steigen, da Investoren strengere Rentabilitätsnachweise fordern. Die Ära ungeprüfter Bewertungen im Technologiesektor ist vorerst beendet.",
+      "hasDivergingNarratives": true,
+      "narrativeComparison": "Marktpaniker sehen im technologischen Durchbruch das Platzen der KI-Blase, während fundamentale Analysten die Korrektur als gesunde Bereinigung und Einstiegschance in effizientere Technologiegenerationen werten.",
       "bullets": [
-        "Ofgem-Preisobergrenze steigt zum Januar um 26 Prozent",
-        "Staatliche Kompensationszahlungen für rund 20 Millionen Haushalte beschlossen",
-        "Steigender Strombedarf durch E-Mobilität und Rechenzentren verschärft die Lage"
+        "Zweistellige Kursverluste bei führenden westlichen Halbleiter- und KI-Werten",
+        "Flucht der Investoren in traditionelle sichere Häfen wie Schweizer Franken und Gold",
+        "Neubewertung der globalen Investitionszyklen im Bereich künstlicher Intelligenz"
       ],
       "sources": [
-        "BBC Business",
-        "The Guardian Business",
+        "WSJ Markets",
+        "CNBC World",
         "Financial Times"
       ],
       "verificationStatus": "Verifiziert · 3 Quellen"
     },
     {
-      "region": "NAHER OSTEN · GEOPOLITIK & ROHSTÖHLE",
-      "title": "Neuartige US-Militärgerüchte treiben Ölpreise auf Fünfjahreshoch",
-      "summary": "Spekulationen über bevorstehende US-Militärschläge gegen den Iran lassen die Rohölpreise zu Jahresbeginn spürbar ansteigen.",
-      "contextExplanation": "Der im vergangenen Jahr ins Stocken geratene diplomatische Prozess und anhaltende maritime Spannungen halten die Risikoprämie an den Energiemärkten hoch. Berichte über mögliche neue US-Interventionen gegen iranische Stellungen haben die Furcht vor einer Eskalation im Persischen Golf und der strategisch vitalen Straße von Hormus neu entfacht. Trotz gegenteiliger diplomatischer Beruhigungsversuche reagieren die Rohölmärkte hochempfindlich auf jegliche Signale aus Washington. Dies konterkariert die Hoffnungen vieler Zentralbanken auf eine rasche und vollständige Beruhigung der importierten Inflation.",
-      "longTermImpact": "Anhaltend volatile Ölpreise zwingen energieintensive Industriezweige weltweit zu permanenter Absicherung und beschleunigen strukturelle Investitionen in alternative Energieträger.",
-      "hasDivergingNarratives": true,
-      "narrativeComparison": "Während Händler und Energieanalysten wegen drohender Versorgungsengpässe mit weiter steigenden Risikoprämien rechnen, spielen offizielle diplomatische Kanäle die Unmittelbarkeit einer militärischen Konfrontation herunter.",
-      "bullets": [
-        "Brent- und WTI-Rohölfutures verzeichnen starkes Jahresauftaktplus",
-        "Berichte über mögliche neue US-Militäraktionen im Nahen Osten",
-        "Anhaltende Blockade- und Sanktionsrisiken belasten die Schifffahrtswege"
-      ],
-      "sources": [
-        "Financial Times",
-        "CNBC World",
-        "Tagesschau Wirtschaft"
-      ],
-      "verificationStatus": "Verifiziert · 3 Quellen"
-    },
-    {
-      "region": "DEUTSCHLAND · FISKAL- UND SOZIALPOLITIK",
-      "title": "Jahreswechsel bringt Mindestlohnanhebung und das Ende des Tankrabatts",
-      "summary": "Mit dem 1. Januar 2027 greifen in Deutschland spürbare Preiserhöhungen an den Zapfsäulen sowie eine staatliche Mindestlohnanpassung.",
-      "contextExplanation": "Das Auslaufen steuerlicher Entlastungen beim Kraftstoff hat zu einem sofortigen Preissprung an den Tankstellen geführt, der Millionen Pendler und die Logistikbranche direkt belastet. Parallel dazu steigt die gesetzliche Lohnuntergrenze auf 14,60 Euro pro Stunde, was vor allem personalintensive Branchen vor neue Kostenherausforderungen stellt. Die Opposition in Form der CSU fordert auf ihrer Winterklausur in Kloster Seeon derweil automatische Steuerausgleiche gegen die kalte Progression, um den wachsenden fiskalischen Druck auf die Mittelschicht abzufedern. Die Kombination aus höheren Energiekosten und steigenden Nominallöhnen hält den geldpolitischen Druck auf die Europäische Zentralbank hoch.",
-      "longTermImpact": "Die dauerhaft höheren Mobilitätskosten zwingen zu einer beschleunigten Transformation hin zu alternativen Antrieben, während Unternehmen die höheren Lohnkosten über Produktivitätssteigerungen kompensieren müssen.",
+      "region": "ZENTRALAFRIKA · HUMANITÄRE & GEOPOLITISCHE KRISE",
+      "title": "Humanitäre Katastrophe in Goma: Regionale Konflikte destabilisieren den Rohstoffgürtel",
+      "summary": "Der Vormarsch Rwanda-unterstützter Milizen auf die kongolesische Grenzstadt Goma verschärft die humanitäre Krise dramatisch und bedroht die Stabilität Zentralafrikas.",
+      "contextExplanation": "Die Einnahme der letzten Schutzzone durch bewaffnete Verbände in der Region Kivu markiert einen neuen Tiefpunkt der kongolesischen Staatlichkeit. Hunderttausende Binnenflüchtlinge sind in der umkämpften Stadt eingeschlossen, während internationale Hilfsorganisationen den Zugang verlieren. Dieser lokale Konflikt ist eng verknüpft mit dem geopolitischen Ringen um die Kontrolle über kritische Rohstoffe wie Kobalt und Coltan, die für die globale Elektronik- und Energiewende unersetzlich sind. Das Versagen regionaler Sicherheitsmechanismen verdeutlicht die Ohnmacht internationaler Institutionen gegenüber asymmetrischer Kriegführung.",
+      "longTermImpact": "Die anhaltende Destabilisierung Zentralafrikas gefährdet die nachhaltige und ethisch einwandfreie Lieferkette essenzieller Batteriemetalle für die globale Industrie.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Spritpreise steigen nach Wegfall steuerlicher Entlastungen deutlich an",
-        "Mindestlohn erhöht sich per Gesetz auf 14,60 Euro pro Stunde",
-        "Politische Forderungen nach automatischem Ausgleich der kalten Progression"
-      ],
-      "sources": [
-        "Handelsblatt",
-        "Tagesschau Wirtschaft"
-      ],
-      "verificationStatus": "Verifiziert · 2 Quellen"
-    },
-    {
-      "region": "OSTASIEN · IMMOBILIENMARKT & STRUKTURKRISE",
-      "title": "Chinas Immobilienkrise vertieft sich durch neue Milliardenverluste bei Vanke",
-      "summary": "Schwerwiegende Verluste bei führenden chinesischen Projektentwicklern nähren Zweifel an einer Bodenbildung des Sektors.",
-      "contextExplanation": "Die anhaltenden Turbulenzen im chinesischen Immobiliensektor zeigen, dass staatliche Stützungsmaßnahmen bislang nicht ausreichen, um das Vertrauen von Käufern und Gläubigern nachhaltig wiederherzustellen. Die Krise strahlt weiterhin auf die breite Binnenkonjunktur aus und dämpft den privaten Konsum, während die lokalen Behörden parallel mit drastischen demografischen Maßnahmen wie Heiratsprämien versuchen, gegenzusteuern. Der anhaltende Abschwung im Bausektor bremst zudem die globale Rohstoffnachfrage und zwingt chinesische Industriekonzerne zu aggressiven Exportstrategien auf den Weltmärkten.",
-      "longTermImpact": "Die schleichende Bilanzbereinigung im chinesischen Immobiliensektor wird das langfristige Wachstumspotenzial der zweitgrößten Volkswirtschaft dämpfen und erfordert eine grundlegende Neuausrichtung des Wachstumsmodells weg vom Bauen hin zu konsumgetriebenen Industrien.",
-      "hasDivergingNarratives": true,
-      "narrativeComparison": "Während internationale Investoren vor einer unkontrollierten Ausweitung der Finanzkrise warnen, setzt Peking auf schrittweise, kontrollierte Restrukturierungen, um systemische Bankenrisiken zu vermeiden.",
-      "bullets": [
-        "Führende chinesische Immobilienentwickler melden drastische Verluste",
-        "Zweifel an der Wirksamkeit bisheriger staatlicher Interventionen",
-        "Lokale Behörden reagieren parallel mit Prämien auf demografische Krise"
+        "Überrennen der kongolesischen Regierungstruppen durch Rwanda-unterstützte Rebellen",
+        "Über eine Million Binnenflüchtlinge in extrem prekärer humanitärer Lage in Goma",
+        "Gefährdung der regionalen Rohstoffförderung und Transportwege"
       ],
       "sources": [
         "WSJ World",
+        "Financial Times",
         "NZZ International"
       ],
-      "verificationStatus": "Verifiziert · 2 Quellen"
+      "verificationStatus": "Verifiziert · 3 Quellen"
     }
   ],
   "cards": [
     {
       "id": "card-1",
       "category": "equities",
-      "sectorLabel": "Industrielle Automatisierung & Verteidigungsinfrastruktur",
-      "ticker": "NYSE:GD",
-      "company": "General Dynamics Corporation",
+      "sectorLabel": "Industrie & Halbleiter-Design",
+      "sector": "Industrie",
+      "ticker": "TYO:6758",
+      "company": "Sony Group Corporation",
       "direction": "Struktureller Trend",
       "isPositive": true,
       "moatScore": 89,
-      "headline": "Geopolitische Restrukturierung sichert langfristige Auftrags-Pipelines im Verteidigungssektor",
-      "contextExplanation": "Die anhaltende Destabilisierung in Europa und im Nahen Osten zwingt westliche Staaten zu dauerhaften Erhöhungen ihrer Wehretats, was etablierte Rüstungs- und Technologiekonzerne mit tiefen Eintrittsbarrieren begünstigt. General Dynamics profitiert als diversifizierter Rüstungs- und Schiffbaukonzern überproportional von der Neuausrichtung maritimer und landbasierter Verteidigungssysteme. Staatliche Beschaffungsprogramme mit Laufzeiten über ein Jahrzehnt garantieren eine hohe Umsatzvisibilität, die von konjunkturellen Zyklen weitgehend entkoppelt ist. Der Burggraben speist sich aus extrem kapitalintensiven Werftstrukturen und strengen Sicherheitsfreigaben, die neue Wettbewerber effektiv fernhalten.",
-      "thesis": "Langfristige Erhöhungen der NATO-Verteidigungsausgaben sichern stabile Cashflows und kontinuierliches Margenwachstum über das nächste Jahrzehnt hinweg.",
-      "bearCase": "Hohe politische Abhängigkeit von staatlichen Budgetentscheidungen und potenzieller Margendruck durch steigende Kosten bei langfristigen Festpreisverträgen.",
+      "headline": "Japanischer Sensor-Gigant profitiert von der Renaissance der Halbleiter-Infrastruktur",
+      "contextExplanation": "Während der jüngste globale KI-Rout durch Software- und Start-up-Disruptionen wie DeepSeek Wellen schlägt, zeigt sich der wahre Wert in der physischen Hardware-Peripherie. Sony kontrolliert den weltweiten Markt für hochpräzise CMOS-Bildsensoren und investiert massiv gemeinsam mit anderen Industrie-Grössen in lokale Design-Ingenieur-Initiativen in Asien. Der Zweitrunden-Effekt liegt darin, dass Automatisierung, Robotik und Edge-AI auf extrem robuste Sensorik angewiesen sind, unabhängig davon, welche Software-Architektur sich am Ende durchsetzt. Das Unternehmen entzieht sich damit dem reinen Daytrading-Rauschen und baut seinen Burggraben über exklusive Fertigungspartnerschaften aus.",
+      "thesis": "Bis 2032 dominiert Sony die physische Sensor-Schnittstelle für autonome Maschinen und Edge-Computing. Die Margen im Halbleitersegment stabilisieren den Konzern nachhaltig.",
+      "bearCase": "Der Titel ist in Japan bereits stark nachgefragt, und eine anhaltende globale Konsumflaute könnte das margenstarke Gaming- und Unterhaltungsgeschäft temporär belasten.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Verteidigungsbudgets in westlichen Industriestaaten auf historischem Wachstumspfad",
-        "Hohe Eintrittsbarrieren durch exklusive Werft- und Systeminfrastruktur",
-        "Langfristige staatliche Abnahmeverträge schützen vor kurzfristigen Zyklen"
+        "Weltmarktführer bei hochpräzisen CMOS-Bildsensoren für industrielle Anwendungen",
+        "Enge Einbindung in japanische Halbleiter-Ausbildungsinitiativen zur Fachkräftesicherung",
+        "Unabhängigkeit von reinem Cloud-KI-Hype durch Fokus auf physische Edge-Peripherie"
+      ],
+      "sources": [
+        "Nikkei Asia",
+        "Financial Times"
+      ],
+      "verificationStatus": "Verifiziert",
+      "sparkline": [
+        42,
+        45,
+        48,
+        51,
+        50,
+        56,
+        59,
+        64
+      ]
+    },
+    {
+      "id": "card-2",
+      "category": "equities",
+      "sectorLabel": "Verteidigung & Luftfahrt",
+      "sector": "Industrie",
+      "ticker": "BIT:LDO",
+      "company": "Leonardo S.p.A.",
+      "direction": "Burggraben wächst",
+      "isPositive": true,
+      "moatScore": 88,
+      "headline": "Europas Rüstungs- und Luftfahrt-Konsolidierung öffnet Türen für strategische Gross-Programme",
+      "contextExplanation": "Die geopolitische Neuordnung zwingt Europa und seine Verbündeten zu massiven, langfristigen Investitionen in die Verteidigungsfähigkeit. Da Italien und Partner wie das Vereinigte Königreich und Japan das Global Combat Air Programme (GCAP) vorantreiben und eine Ausweitung auf strategische Partner diskutieren, profitiert Leonardo als Kernarchitekt von Avionik und hochentwickelten Verteidigungssystemen. Diese staatlich abgesicherten Multi-Milliarden-Programme bieten eine Umsatzvisibilität, die weit über konjunkturelle Zyklen hinausgeht. Der Burggraben basiert auf strengen Sicherheitsfreigaben und jahrzehntelanger technologischer Integration.",
+      "thesis": "Das GCAP-Konsortium sichert Leonardo für das nächste Jahrzehnt eine Monopolstellung bei europäischen Kampfflugzeug-Systemen der nächsten Generation.",
+      "bearCase": "Politische Verzögerungen bei multinationalen Beschaffungsprogrammen und bürokratische Hürden könnten das Umsatzwachstum dämpfen, während die Bewertung ambitioniert ist.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
+      "bullets": [
+        "Zentraler Pfeiler des trilateralen Kampfjet-Programms (GCAP)",
+        "Staatlich garantierte Auftragsbücher mit Laufzeiten über Dekaden",
+        "Hohe Eintrittshürden durch technologische Geheimhaltung und Zertifizierungen"
+      ],
+      "sources": [
+        "Wall Street Journal",
+        "Handelsblatt"
+      ],
+      "verificationStatus": "Verifiziert",
+      "sparkline": [
+        30,
+        34,
+        38,
+        43,
+        49,
+        55,
+        60,
+        68
+      ]
+    },
+    {
+      "id": "card-3",
+      "category": "commodities",
+      "sectorLabel": "Agrarrohstoffe",
+      "sector": "Rohstoffe",
+      "ticker": "TVC:SUGAR",
+      "company": "Globaler Zucker-Terminmarkt",
+      "direction": "Struktureller Trend",
+      "isPositive": true,
+      "moatScore": 84,
+      "headline": "Klimawandel und extremste El Niño-Phasen verknappen globale Zucker- und Nahrungsmittel-Ketten",
+      "contextExplanation": "Meteorologische Daten bestätigen, dass der stärkste El Niño seit 1950 die globalen Agrar- und Frachtrouten massiv durcheinanderwirbelt. Neben Kaffee stehen vor allem Zuckerrohranbaugebiete in Lateinamerika und Asien unter erheblichem Ertragsdruck. Da Zucker nicht nur ein Grundnahrungsmittel, sondern zunehmend auch ein wichtiges Vorprodukt für Biotreibstoffe ist, führt die angebotsseitige Verknappung zu strukturellen Preissteigerungen. Investoren nutzen physisch besicherte Terminkontrakte als wirksamen Inflationsschutz abseits volatiler Technologiewerte.",
+      "thesis": "Anhaltende Wetteranomalien und steigende Düngemittelkosten halten das Angebot verknappt, was langfristig höhere Preisböden im Terminmarkt etabliert.",
+      "bearCase": "Regierungseingriffe zur Dämpfung von Lebensmittelpreisen und plötzliche Nachfragerückgänge durch Rezessionen in Schwellenländern bergen Korrekturrisiken.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
+      "bullets": [
+        "Einfluss des stärksten El Niño seit 1950 auf Ernteerträge in Kernregionen",
+        "Doppelte Nachfrage als Nahrungsmittel und industrieller Bio-Ethanol-Rohstoff",
+        "Physische Lagerbestände auf mehrjährigem Tiefpunkt"
+      ],
+      "sources": [
+        "CNBC World",
+        "Financial Times"
+      ],
+      "verificationStatus": "Verifiziert",
+      "sparkline": [
+        50,
+        48,
+        53,
+        58,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    {
+      "id": "card-4",
+      "category": "commodities",
+      "sectorLabel": "Industriemetalle & Energiewende",
+      "sector": "Rohstoffe",
+      "ticker": "TVC:ALU",
+      "company": "Aluminium-Spotmarkt",
+      "direction": "Burggraben wächst",
+      "isPositive": true,
+      "moatScore": 86,
+      "headline": "Energieintensive Primärproduktion treibt den strukturellen Wert von Primär-Aluminium",
+      "contextExplanation": "Die Eskalation im Nahen Osten und die volatilen globalen Energiepreise treffen besonders die energieintensive Primär-Aluminiumproduktion schwer. Da Schmelzen in Europa und Asien permanent unter dem Druck steigenkender Stromkosten und strengerer Umweltvorgaben leiden, schrumpft das globale Angebot spürbar. Gleichzeitig treiben der Leichtbau in der E-Mobilität und der Ausbau von Stromnetzen die Nachfrage unaufhaltsam an. Der Markt belohnt Produzenten mit direktem Zugang zu kostengünstigen, grünen Energiequellen.",
+      "thesis": "Strukturelle Strompreissteigerungen verhindern den Kapazitätsaufbau neuer Schmelzen, wodurch bestehende Produzenten mit gesicherter Energie langfristig hohe Margen einfahren.",
+      "bearCase": "Eine globale Rezession könnte die industrielle Nachfrage im Bau- und Verpackungssektor so stark dämpfen, dass steigende Energiepreise kompensiert werden.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
+      "bullets": [
+        "Enge Kopplung an dauerhaft höhere globale Strom- und Gaskosten",
+        "Unverzichtbares Material für den globalen Netzausbau und Elektromobilität",
+        "Angebotsdisziplin durch permanent abgeschaltete Schmelzkapazitäten in Industrieländern"
+      ],
+      "sources": [
+        "The Guardian Business",
+        "Bloomberg Markets"
+      ],
+      "verificationStatus": "Verifiziert",
+      "sparkline": [
+        60,
+        62,
+        59,
+        65,
+        68,
+        73,
+        76,
+        81
+      ]
+    },
+    {
+      "id": "card-5",
+      "category": "equities",
+      "sectorLabel": "Finanzmarktinfrastruktur & Daten",
+      "sector": "Finanzen",
+      "ticker": "NYSE:MSCI",
+      "company": "MSCI Inc.",
+      "direction": "Struktureller Trend",
+      "isPositive": true,
+      "moatScore": 94,
+      "headline": "Unverzichtbare Finanzmarktdaten und Index-Monopole profitieren von globaler Umschichtung",
+      "contextExplanation": "In einer Phase, in der geopolitische Schocks, Handelskonflikte (wie die US-Zölle auf kanadische Autos und China-Restriktionen) und Zinsvolatilität die Märkte prägen, suchen institutionelle Investoren verstärkt nach verlässlichen Risikomodellen und ESG-konformen Indizes. MSCI agiert hier als unverzichtbarer Infrastruktur-Anbieter. Der Burggraben basiert auf regulatorischen Standards und passiven Anlagegeldern, die weltweit an MSCI-Indizes gekoppelt sind. Jede Umschichtung von Portfolios generiert wiederkehrende Daten- und Lizenzgebühren, ohne dass das Unternehmen nennenswerte Kreditrisiken trägt.",
+      "thesis": "MSCI bleibt das unverzichtbare Betriebssystem für globale Asset Allocation, mit hoher Preissetzungsmacht bei ESG- und Klima-Risikoanalysen.",
+      "bearCase": "Ein lang anhaltender Bärenmarkt oder drastische Rückgänge im passiven ETF-Volumen könnten das organische Wachstum der Lizenzgebühren vorübergehend abflachen.",
+      "hasDivergingNarratives": false,
+      "narrativeComparison": "",
+      "bullets": [
+        "Globaler Standard für institutionelle Aktien-Benchmarks und Risikomanagement",
+        "Hochemissionsfreies Geschäftsmodell mit extrem hohen operativen Margen",
+        "Wachsende Nachfrage nach geopolitischen Risiko- und Lieferketten-Indizes"
       ],
       "sources": [
         "Wall Street Journal",
@@ -203,204 +354,55 @@
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
-        110,
-        115,
-        112,
-        120,
-        128,
-        135,
-        142,
-        150
-      ]
-    },
-    {
-      "id": "card-2",
-      "category": "equities",
-      "sectorLabel": "Pharma & Medizintechnik",
-      "ticker": "NYSE:MDT",
-      "company": "Medtronic plc",
-      "direction": "Burggraben wächst",
-      "isPositive": true,
-      "moatScore": 91,
-      "headline": "Demografischer Wandel und technologische Integration stärken Medizingeräte-Marktführer",
-      "contextExplanation": "Die alternde Weltbevölkerung in den Industrienationen treibt die Nachfrage nach innovativen Medizintechnologien, chirurgischen Robotersystemen und kardiovaskulären Implantaten strukturell an. Medtronic nutzt seine enorme globale Vertriebskraft und langjährigen Klinikbeziehungen, um digitale Gesundheitslösungen und KI-gestützte Diagnostik nahtlos in bestehende Krankenhaus-Workflows zu integrieren. Der Burggraben basiert auf regulatorischen Zulassungshürden und extremen Wechselkosten für medizinisches Fachpersonal, das an proprietäre Plattformen gebunden ist. Langfristig wächst die Nachfrage unabhängig von konjunkturellen Dellen.",
-      "thesis": "Strukturelles Patientenwachstum und kontinuierliche Produktinnovationen sichern stabile Dividenden und moderate Margenausweitung.",
-      "bearCase": "Preissubventionen durch staatliche Gesundheitssysteme und regulatorische Verzögerungen bei der Zulassung neuer Medizinprodukte belasten kurzfristig die Bewertung.",
-      "hasDivergingNarratives": false,
-      "narrativeComparison": "",
-      "bullets": [
-        "Strukturelles Wachstum durch alternde Demografie in Nordamerika und Europa",
-        "Hohe Wechselkosten und klinische Bindung sichern langfristige Marktanteile",
-        "Fokus auf minimalinvasive Chirurgie und digitale Patientenüberwachung"
-      ],
-      "sources": [
-        "Financial Times",
-        "Tagesschau Wirtschaft"
-      ],
-      "verificationStatus": "Verifiziert",
-      "sparkline": [
-        80,
-        82,
-        85,
-        84,
-        88,
-        91,
-        95,
-        98
-      ]
-    },
-    {
-      "id": "card-3",
-      "category": "commodities",
-      "sectorLabel": "Strategischer Agrarrohstoff",
-      "ticker": "TVC:KC1!",
-      "company": "Arabica-Kaffee-Terminmarkt",
-      "direction": "Struktureller Trend",
-      "isPositive": true,
-      "moatScore": 84,
-      "headline": "Klimatische Volatilität und geopolitische Handelskonflikte verknappen das Angebot nachhaltig",
-      "contextExplanation": "Der globale Kaffeemarkt sieht sich durch extreme Wetterphänomene wie den stärksten El Niño seit Jahrzehnten und Handelsspannungen zwischen wichtigen Produzenten- und Konsumentennationen mit strukturellen Engpässen konfrontiert. Arabica-Preise spiegeln die physische Verknappung wider, da traditionelle Anbauregionen in Lateinamerika unter unvorhersehbaren Ernteausfällen leiden. Agrarkonzerne mit diversifizierten Beschaffungs- und Lagerungsstrukturen können diese Preisschübe an den Endverbraucher weitergeben. Langfristig steigen die Gestehungskosten durch sinkende Anbauflächen und höhere Anforderungen an nachhaltige Lieferketten.",
-      "thesis": "Anhalten des Klimawandels und steigende Transportkosten treiben die strukturelle Teuerung von Premium-Agrarrohstoffen voran.",
-      "bearCase": "Nachfragezerstörung durch dauerhaft hohe Endkundenpreise und rasche Substitutionsprozesse hin zu Robusta-Sorten.",
-      "hasDivergingNarratives": false,
-      "narrativeComparison": "",
-      "bullets": [
-        "Stärkster El Niño seit 1950 beeinträchtigt Ernteerträge in Südamerika",
-        "Handelskonflikte und Zollsorgen verschärfen globale Lieferkettenrisiken",
-        "Steigende Nachfrage nach verifizierten, nachhaltig angebauten Bohnen"
-      ],
-      "sources": [
-        "Wall Street Journal",
-        "CNBC World"
-      ],
-      "verificationStatus": "Verifiziert",
-      "sparkline": [
-        150,
-        162,
-        175,
-        170,
-        185,
-        198,
-        210,
-        225
-      ]
-    },
-    {
-      "id": "card-4",
-      "category": "commodities",
-      "sectorLabel": "Maritime Logistik & Frachtraten",
-      "ticker": "TVC:BDI",
-      "company": "Globaler Frachtraten- und Schifffahrtssektor",
-      "direction": "Struktureller Trend",
-      "isPositive": true,
-      "moatScore": 86,
-      "headline": "Geopolitische Routenumleitungen und Klimaphänomene belasten globale Frachtkapazitäten",
-      "contextExplanation": "Die anhaltende Meidung traditioneller maritimer Engpässe wie des Roten Meeres und die zusätzlichen Belastungen wichtiger Kanalsysteme durch extreme Wetterbedingungen erzwingen längere Umwegrouten für die globale Handelsflotte. Dies führt zu einer künstlichen Verknappung verfugbarer Schiffs-Tonnage und hält die Frachtraten auf einem im historischen Vergleich erhöhten Niveau. Reeder und Betreiber flexibler Containerschiffe profitieren von dieser strukturellen Ineffizienz. Der Burggraben liegt in den enormen Kapitalkosten für den Neubau und die Modernisierung emissionsarmer Flotten.",
-      "thesis": "Dauerhafte sicherheitspolitische Risiken und Umweltauflagen zwingen die Schifffahrt zu permanent verlängerten Routen.",
-      "bearCase": "Überkapazitäten durch aggressive Werft-Neubauten in den kommenden Jahren könnten die Raten bei nachlassendem Welthandel belasten.",
-      "hasDivergingNarratives": false,
-      "narrativeComparison": "",
-      "bullets": [
-        "Permanente Vermeidung des Roten Meeres verlängert Transaktionszeiten",
-        "El Niño beeinträchtigt die Passierbarkeit wichtiger Binnenwasserstraßen",
-        "Kapitalintensive Flottenmodernisierung begrenzt das Angebot an Tonnage"
-      ],
-      "sources": [
-        "Wall Street Journal",
-        "CNBC World"
-      ],
-      "verificationStatus": "Verifiziert",
-      "sparkline": [
-        1200,
-        1350,
-        1300,
-        1450,
-        1600,
-        1550,
-        1700,
-        1850
-      ]
-    },
-    {
-      "id": "card-5",
-      "category": "equities",
-      "sectorLabel": "Finanzmarktinfrastruktur & Datenmonopole",
-      "ticker": "NYSE:EXPN",
-      "company": "Experian plc",
-      "direction": "Burggraben wächst",
-      "isPositive": true,
-      "moatScore": 95,
-      "headline": "Digitalisierte Kreditmärkte und Betrugsprävention festigen Daten-Monopole",
-      "contextExplanation": "In einem durch Künstliche Intelligenz und fragmentierte digitale Kanäle geprägten Finanzmarkt steigt der Bedarf an verlässlicher Identitätsprüfung und Bonitätsbewertung rasant an. Experian agiert als unverzichtbarer Infrastrukturdienstleister, der Kreditgeber, Banken und E-Commerce-Plattformen mit Echtzeit-Risikodaten versorgt. Der tiefe Burggraben basiert auf regulatorischen Zulassungen, enormen historischen Datenbanken und extrem hohen Netzwerkeffekten, die für neue Wettbewerber unüberwindbar sind. Banken lagern die Kernprüfung zunehmend an diese spezialisierten Datenmonopole aus.",
-      "thesis": "Steigende Komplexität der Finanzkriminalität und digitaler Kreditvergabe sichern zweistellige Wachstumsraten im B2B-Datengeschäft.",
-      "bearCase": "Strengere globale Datenschutzgesetze und kartellrechtliche Prüfungen der Marktmacht großer Auskunfteien.",
-      "hasDivergingNarratives": false,
-      "narrativeComparison": "",
-      "bullets": [
-        "Unverzichtbare Infrastruktur für automatisierte Kredit- und Risikoprüfungen",
-        "Wachsende Bedeutung von KI-gestützten Betrugspräventionslösungen",
-        "Hohe Eintrittsbarrieren durch exklusive Datenhistorien und Skaleneffekte"
-      ],
-      "sources": [
-        "Financial Times",
-        "Wall Street Journal"
-      ],
-      "verificationStatus": "Verifiziert",
-      "sparkline": [
-        32,
-        34,
-        33,
-        36,
-        38,
-        40,
-        42,
-        45
+        70,
+        72,
+        75,
+        79,
+        83,
+        86,
+        90,
+        95
       ]
     },
     {
       "id": "card-6",
       "category": "crypto",
-      "sectorLabel": "Dezentrale Smart-Contract-Infrastruktur",
-      "ticker": "COIN:NEAR",
-      "company": "NEAR Protocol",
-      "direction": "Struktureller Trend",
+      "sectorLabel": "Digitale Infrastruktur & Tokenisierung",
+      "sector": "Krypto",
+      "ticker": "COIN:SOL",
+      "company": "Solana Network",
+      "direction": "Burggraben wächst",
       "isPositive": true,
       "moatScore": 81,
-      "headline": "Chain Abstraction und Skalierungsarchitekturen treiben institutionelle Web3-Adoption",
-      "contextExplanation": "Während spekulative Segmente volatil bleiben, konzentriert sich die institutionelle Nachfrage auf Protokolle, die eine nahtlose Nutzererfahrung über fragmentierte Blockchains hinweg ermöglichen. NEAR Protocol positioniert sich durch seinen Fokus auf Chain Abstraction als führende Schicht für Entwickler, die dezentrale Anwendungen ohne technische Hürden für Endnutzer zugänglich machen wollen. Der Burggraben wächst durch eine wachsende Entwickler-Community und die Integration in traditionelle Cloud- und Enterprise-Infrastrukturen. Die Skalierbarkeit durch Sharding entlastet Netzwerke und senkt Transaktionskosten signifikant.",
-      "thesis": "Fortschreitende Interoperabilität und die Tokenisierung realer Assets (RWA) verankern performante Layer-1-Protokolle dauerhaft in der Finanzarchitektur.",
-      "bearCase": "Intrefferenz durch konkurrierende Layer-2-Lösungen und regulatorische Unsicherheiten bezüglich tokenisierter Assets im globalen Bankensektor.",
+      "headline": "High-Performance-Blockchain etabliert sich als Rückgrat für institutionelle Asset-Tokenisierung",
+      "contextExplanation": "Abseits des spekulativen Krypto-Rauschens verlagert sich der Fokus institutioneller Finanzakteure auf ultraschnelle, kosteneffiziente Settlement-Schichten. Solana hat sich durch kontinuierliche Stabilität und extrem hohe Transaktionsdurchsätze als bevorzugtes Netzwerk für tokenisierte reale Vermögenswerte (RWA) und Micropayment-Strukturen positioniert. Der Zweitrunden-Effekt zeigt sich darin, dass traditionelle Fintechs und Zahlungsdienstleister zunehmend auf diese Infrastruktur zurückgreifen, um grenzüberschreitende Transaktionskosten drastisch zu senken, was die Netzwerkaktivität unabhängig von reinen Retail-Trends absichert.",
+      "thesis": "Bis 2030 standardisieren institutionelle Emittenten den Grossteil tokenisierter Anleihen und Real-World-Assets über hochskalierbare Netzwerke wie Solana.",
+      "bearCase": "Netzwerkausfälle in der Vergangenheit und regulatorische Unsicherheiten bezüglich digitaler Assets bleiben operationelle Risiken für Grossanleger.",
       "hasDivergingNarratives": false,
       "narrativeComparison": "",
       "bullets": [
-        "Fokus auf Chain Abstraction vereinfacht die Nutzung für Web2-Anwender",
-        "Effiziente Sharding-Architektur garantiert hohe Transaktionsgeschwindigkeiten",
-        "Wachsende Adaption im Bereich dezentraler Identitäten und Enterprise-Kollaboration"
+        "Führende Transaktionsgeschwindigkeit und niedrige Gebühren für Entwickler",
+        "Wachsende Adoption durch institutionelle Emittenten von tokenisierten Assets",
+        "Robuste Validator-Struktur trotz historischer Stresstests"
       ],
       "sources": [
-        "Financial Times",
-        "Wall Street Journal"
+        "CNBC World",
+        "Financial Times"
       ],
       "verificationStatus": "Verifiziert",
       "sparkline": [
-        3.2,
-        3.5,
-        3.1,
-        4,
-        4.8,
-        4.5,
-        5.2,
-        5.8
+        35,
+        40,
+        38,
+        46,
+        52,
+        60,
+        67,
+        75
       ]
     }
   ],
   "recentHistory": [
-    "SoFi Technologies, Inc. (Digitale Banking-Infrastruktur)",
-    "Polkadot Network (Interoperabilitäts-Architektur)",
-    "Rockwell Automation, Inc.",
-    "Zimmer Biomet Holdings, Inc.",
-    "Lithium-Spotmarkt",
-    "Golar LNG Limited",
     "Intercontinental Exchange, Inc.",
     "Chainlink Network",
     "ASML Holding N.V.",
@@ -419,15 +421,15 @@
     "Arabica-Kaffee-Terminmarkt",
     "Globaler Frachtraten- und Schifffahrtssektor",
     "Experian plc",
-    "NEAR Protocol"
+    "NEAR Protocol",
+    "Sony Group Corporation",
+    "Leonardo S.p.A.",
+    "Globaler Zucker-Terminmarkt",
+    "Aluminium-Spotmarkt",
+    "MSCI Inc.",
+    "Solana Network"
   ],
   "recentWorldTopics": [
-    "Washingtons Militärschlag gegen Havanna markiert die Zäsur einer neuen Interventionsdoktrin",
-    "Singapurs harte Justiz-Keule: Erster Staatsanwalts-Schlag im globalen Halbleiter-Schmuggel",
-    "NATO reagiert mit koordiniertem Bündnisschlag auf Angriffe gegen Unterwasser-Infrastruktur",
-    "Ölmärkte atmen auf: Trump-Signale dämpfen temporär die Risikoprämie der Golf-Region",
-    "Der Fall von Goma: Ruanda-unterstützte Milizen überrennen Kongos letzte Schutzzone",
-    "Berlin institutionalisiert das Aktiensparen als neue Säule der staatlichen Altersvorsorge",
     "Washingtons Kuba-Intervention: Die neue Doktrin der regionalen Hegemonie",
     "Die Fragmentierung des digitalen Bankwesens durch KI-gestützte Sabotage",
     "SK Hynix setzt auf massive Kapazitätserweiterung trotz Marktvolatilität",
@@ -445,6 +447,12 @@
     "Großbritanniens Energiepreise springen zum Jahreswechsel drastisch nach oben",
     "Neuartige US-Militärgerüchte treiben Ölpreise auf Fünfjahreshoch",
     "Jahreswechsel bringt Mindestlohnanhebung und das Ende des Tankrabatts",
-    "Chinas Immobilienkrise vertieft sich durch neue Milliardenverluste bei Vanke"
+    "Chinas Immobilienkrise vertieft sich durch neue Milliardenverluste bei Vanke",
+    "Die neue Frontlinie: Militärische Eskalation im Iran bricht alte Sicherheitsarchitekturen auf",
+    "Strukturwandel im Reich der Mitte: Multinationale Konzerne unter härterem Binnen-Druck",
+    "Protektionismus als Dauermodus: Washington verschärft Zölle und Marktabschottung",
+    "Energetische Belastungsprobe: Verbraucherpreise steigen durch strukturelle Kostenfaktoren",
+    "Das Ende der Euphorie: KI-Disruption und Sektor-Rotation erschüttern Börsen",
+    "Humanitäre Katastrophe in Goma: Regionale Konflikte destabilisieren den Rohstoffgürtel"
   ]
 }
